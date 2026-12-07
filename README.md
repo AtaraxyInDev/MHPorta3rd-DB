@@ -8,6 +8,11 @@ Armas · Armaduras · Joyas · Talismanes · Habilidades
 [![Static](https://img.shields.io/badge/type-static%20offline-d9a441)](app/index.html)
 [![Lang](https://img.shields.io/badge/lang-ES%20%2F%20EN-8a6d2f)](#idiomas)
 [![Android](https://img.shields.io/badge/Android-Capacitor-3ddc84)](#android)
+[![Web](https://img.shields.io/badge/web-live%20demo-d9a441)](https://ataraxyindev.github.io/MHPorta3rd-DB/)
+
+🇪🇸 Español · [🇬🇧 English](README.en.md)
+
+**[▶ Abrir la demo en vivo](https://ataraxyindev.github.io/MHPorta3rd-DB/)**
 
 </div>
 
