@@ -1,0 +1,6576 @@
+{
+ "game": "Monster Hunter Portable 3rd (HD Ver., NPJB40001)",
+ "total": 164,
+ "joyas": [
+  {
+   "id": 0,
+   "nombre_es": "Aturdir +1 [1]",
+   "nombre_en": "SteadfastJwl[1]",
+   "nombre_jp": "耐絶珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 4,
+     "nombre_es": "Aturdir",
+     "nombre_en": "Stun",
+     "puntos": 1
+    },
+    {
+     "id": 2,
+     "nombre_es": "Paralisis",
+     "nombre_en": "Paralysis",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Colm. ave Wyvern",
+     "material_en": "Brd Wyvern Fang",
+     "cantidad": 3
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "nombre_es": "Aturdir +2 [1]",
+   "nombre_en": "VigilanceJwl[1]",
+   "nombre_jp": "制絶珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 4,
+     "nombre_es": "Aturdir",
+     "nombre_en": "Stun",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Adorno Real",
+     "material_en": "Regal Frill",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pelo Aoashira",
+     "material_en": "Aoashira Pelt",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel. G. Jaggi+",
+     "material_en": "Grt Jaggi Hide+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nombre_es": "Parálisis+1 [1]",
+   "nombre_en": "ParalysisJwl[1]",
+   "nombre_jp": "耐痺珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 2,
+     "nombre_es": "Paralisis",
+     "nombre_en": "Paralysis",
+     "puntos": 1
+    },
+    {
+     "id": 1,
+     "nombre_es": "Veneno",
+     "nombre_en": "Poison",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Bnahabra",
+     "material_en": "Bnahabra Shell",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nombre_es": "Parálisis+3 [2]",
+   "nombre_en": "ParalysisJwl[2]",
+   "nombre_jp": "耐痺珠【２】",
+   "rareza": 6,
+   "ranuras": 2,
+   "req_hr": 1,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 2,
+     "nombre_es": "Paralisis",
+     "nombre_en": "Paralysis",
+     "puntos": 3
+    },
+    {
+     "id": 1,
+     "nombre_es": "Veneno",
+     "nombre_en": "Poison",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Rangu",
+     "material_en": "Rangurotora Clw",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Fluido monstruo",
+     "material_en": "Monster Fluid",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa Inmovil.",
+     "material_en": "Torpor Sac",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nombre_es": "Sueño +1 [1]",
+   "nombre_en": "Pep Jewel[1]",
+   "nombre_jp": "耐眠珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 3,
+     "nombre_es": "Sueño",
+     "nombre_en": "Sleep",
+     "puntos": 1
+    },
+    {
+     "id": 5,
+     "nombre_es": "Barr/Nieve",
+     "nombre_en": "Mud/Snow",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Baggi",
+     "material_en": "Baggi Hide",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nombre_es": "Sueño +3 [2]",
+   "nombre_en": "Pep Jewel[2]",
+   "nombre_jp": "耐眠珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 3,
+     "nombre_es": "Sueño",
+     "nombre_en": "Sleep",
+     "puntos": 3
+    },
+    {
+     "id": 5,
+     "nombre_es": "Barr/Nieve",
+     "nombre_en": "Mud/Snow",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cresta Baggi",
+     "material_en": "Regal Crest",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel cálida",
+     "material_en": "Warm Pelt",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa de coma",
+     "material_en": "Coma Sac",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nombre_es": "Veneno +1 [1]",
+   "nombre_en": "Antidote Jwl[1]",
+   "nombre_jp": "耐毒珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 1,
+     "nombre_es": "Veneno",
+     "nombre_en": "Poison",
+     "puntos": 1
+    },
+    {
+     "id": 4,
+     "nombre_es": "Aturdir",
+     "nombre_en": "Stun",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Furogi",
+     "material_en": "Froggi Hide",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "nombre_es": "Veneno +3 [2]",
+   "nombre_en": "Antidote Jwl[2]",
+   "nombre_jp": "耐毒珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 1,
+     "nombre_es": "Veneno",
+     "nombre_en": "Poison",
+     "puntos": 3
+    },
+    {
+     "id": 4,
+     "nombre_es": "Aturdir",
+     "nombre_en": "Stun",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Concha G. Furogi",
+     "material_en": "Grt Frggi Arm",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Lanzagritos",
+     "material_en": "Screamer",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa de toxinas",
+     "material_en": "Toxin Sac",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "nombre_es": "NieDefBaja+2[1]",
+   "nombre_en": "FortitudeJwl[1]",
+   "nombre_jp": "耐防珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 86,
+     "nombre_es": "NieDefBaja",
+     "nombre_en": "Fortitude",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Semilla armadura",
+     "material_en": "Armor Seed",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Catalizador",
+     "material_en": "Catalyst",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "nombre_es": "Anti-robo +2[1]",
+   "nombre_en": "Alarm Jewel[1]",
+   "nombre_jp": "防盗珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 36,
+     "nombre_es": "Anti-robo",
+     "nombre_en": "Anti-Theft",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Vid Felyne",
+     "material_en": "Felvine",
+     "cantidad": 3
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "nombre_es": "Barr/Nieve+1[1]",
+   "nombre_en": "Teflon Jewel[1]",
+   "nombre_jp": "耐粘珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 5,
+     "nombre_es": "Barr/Nieve",
+     "nombre_en": "Mud/Snow",
+     "puntos": 1
+    },
+    {
+     "id": 3,
+     "nombre_es": "Sueño",
+     "nombre_en": "Sleep",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Rhenoplos",
+     "material_en": "Rhenoplos Shell",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "nombre_es": "Barr/Nieve+2[1]",
+   "nombre_en": "LubricantJwl[1]",
+   "nombre_jp": "抗粘珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 5,
+     "nombre_es": "Barr/Nieve",
+     "nombre_en": "Mud/Snow",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cap. int. Rangu",
+     "material_en": "Rangrtora Belly",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Mineral Bealita",
+     "material_en": "Bealite Ore",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "nombre_es": "Antisept. +1[1]",
+   "nombre_en": "RetroviralJwl[1]",
+   "nombre_jp": "耐菌珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 76,
+     "nombre_es": "Antisept.",
+     "nombre_en": "Antiseptic",
+     "puntos": 1
+    },
+    {
+     "id": 6,
+     "nombre_es": "Sentido",
+     "nombre_en": "Sense",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Ludroth",
+     "material_en": "Ludroth Hide",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "nombre_es": "Antisept. +2[1]",
+   "nombre_en": "AntiviralJwl[1]",
+   "nombre_jp": "抗菌珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 76,
+     "nombre_es": "Antisept.",
+     "nombre_en": "Antiseptic",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Esponjosa",
+     "material_en": "Spongy Hide",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cristal tierra",
+     "material_en": "Earth Crystal",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "nombre_es": "Temb.anul.+1[1]",
+   "nombre_en": "Anchor Jewel[1]",
+   "nombre_jp": "耐震珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 63,
+     "nombre_es": "Temb.anul.",
+     "nombre_en": "Quake Res",
+     "puntos": 1
+    },
+    {
+     "id": 3,
+     "nombre_es": "Sueño",
+     "nombre_en": "Sleep",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Barro Fértil",
+     "material_en": "Fertile Mud",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "nombre_es": "Temb.anul.+2[1]",
+   "nombre_en": "Tectonic Jwl[1]",
+   "nombre_jp": "抗震珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 63,
+     "nombre_es": "Temb.anul.",
+     "nombre_en": "Quake Res",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cráneo Hapu",
+     "material_en": "Hprbkka Skl Shl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bicho carpintero",
+     "material_en": "Carpenterbug",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "nombre_es": "Res. Calor+2[1]",
+   "nombre_en": "Cooling Jwl[1]",
+   "nombre_jp": "耐暑珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 44,
+     "nombre_es": "Res. Calor",
+     "nombre_en": "Heat Res",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cristal hielo",
+     "material_en": "Ice Crystal",
+     "cantidad": 3
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "nombre_es": "Res. Frio +2[1]",
+   "nombre_en": "Warming Jwl[1]",
+   "nombre_jp": "耐寒珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 45,
+     "nombre_es": "Res. Frio",
+     "nombre_en": "Cold Res",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Baggi",
+     "material_en": "Baggi Scale",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "nombre_es": "Prot. oido+1[1]",
+   "nombre_en": "Earplug Jwl[1]",
+   "nombre_jp": "防音珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 35,
+     "nombre_es": "Prot. oido",
+     "nombre_en": "HearProtct",
+     "puntos": 1
+    },
+    {
+     "id": 34,
+     "nombre_es": "Protección",
+     "nombre_en": "Protection",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cincha Rathian",
+     "material_en": "Rathian Webbing",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Oreja Urukususu",
+     "material_en": "Urukusu Ear",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Caparazon Tigrex",
+     "material_en": "Tigrex Carapace",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "nombre_es": "Prot. oido+4[3]",
+   "nombre_en": "Earplug Jwl[3]",
+   "nombre_jp": "防音珠【３】",
+   "rareza": 6,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 35,
+     "nombre_es": "Prot. oido",
+     "nombre_en": "HearProtct",
+     "puntos": 4
+    },
+    {
+     "id": 34,
+     "nombre_es": "Protección",
+     "nombre_en": "Protection",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Colm. Tig. Neg.",
+     "material_en": "Blk Tigrex Fang",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Piel Aterradora",
+     "material_en": "Uncanny Hide+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "nombre_es": "PresViento+1[1]",
+   "nombre_en": "WindpressJwl[1]",
+   "nombre_jp": "防風珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 46,
+     "nombre_es": "PresViento",
+     "nombre_en": "WindPress",
+     "puntos": 1
+    },
+    {
+     "id": 50,
+     "nombre_es": "Destino",
+     "nombre_en": "Fate",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Jinouga",
+     "material_en": "Jinouga Claw",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Min. Dragonita",
+     "material_en": "Dragonite Ore",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "nombre_es": "PresViento+3[2]",
+   "nombre_en": "WindpressJwl[2]",
+   "nombre_jp": "防風珠【２】",
+   "rareza": 5,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 46,
+     "nombre_es": "PresViento",
+     "nombre_en": "WindPress",
+     "puntos": 3
+    },
+    {
+     "id": 50,
+     "nombre_es": "Destino",
+     "nombre_en": "Fate",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Colm. Marino",
+     "material_en": "Sapphire Fang",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Min. Carbalita",
+     "material_en": "Carbalite Ore",
+     "cantidad": 3
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "nombre_es": "Ataque +1 [1]",
+   "nombre_en": "Attack Jewel[1]",
+   "nombre_jp": "攻撃珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 32,
+     "nombre_es": "Ataque",
+     "nombre_en": "Attack",
+     "puntos": 1
+    },
+    {
+     "id": 33,
+     "nombre_es": "Defensa",
+     "nombre_en": "Defense",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Jaggi",
+     "material_en": "Jaggi Scale",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Semilla de poder",
+     "material_en": "Power Seed",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "nombre_es": "Ataque +3 [2]",
+   "nombre_en": "Attack Jewel[2]",
+   "nombre_jp": "攻撃珠【２】",
+   "rareza": 6,
+   "ranuras": 2,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 32,
+     "nombre_es": "Ataque",
+     "nombre_en": "Attack",
+     "puntos": 3
+    },
+    {
+     "id": 33,
+     "nombre_es": "Defensa",
+     "nombre_en": "Defense",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Wyv. fuego",
+     "material_en": "Fire Wyvern Clw",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Droga demoníaca",
+     "material_en": "Demondrug",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "nombre_es": "Ataque +5 [3]",
+   "nombre_en": "Attack Jewel[3]",
+   "nombre_jp": "攻撃珠【３】",
+   "rareza": 4,
+   "ranuras": 3,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 32,
+     "nombre_es": "Ataque",
+     "nombre_en": "Attack",
+     "puntos": 5
+    },
+    {
+     "id": 33,
+     "nombre_es": "Defensa",
+     "nombre_en": "Defense",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Barioth+",
+     "material_en": "Barioth Claw+",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Megadroga demon.",
+     "material_en": "Mega Demondrug",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "nombre_es": "Experto +1 [1]",
+   "nombre_en": "Expert Jewel[1]",
+   "nombre_jp": "達人珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 12,
+     "nombre_es": "Experto",
+     "nombre_en": "Expert",
+     "puntos": 1
+    },
+    {
+     "id": 43,
+     "nombre_es": "R. dragón",
+     "nombre_en": "Dragon Res",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Diente Afilado",
+     "material_en": "Sharp Fang",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Mineral hierro",
+     "material_en": "Iron Ore",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "nombre_es": "Experto +3 [2]",
+   "nombre_en": "Expert Jewel[2]",
+   "nombre_jp": "達人珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 2,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 12,
+     "nombre_es": "Experto",
+     "nombre_en": "Expert",
+     "puntos": 3
+    },
+    {
+     "id": 43,
+     "nombre_es": "R. dragón",
+     "nombre_en": "Dragon Res",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Ala Naruga",
+     "material_en": "Nargacuga Wing",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra G. Baggi",
+     "material_en": "Grt Baggi Claw",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Esc. Lud. Real+",
+     "material_en": "RoyalLudrthScl+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "nombre_es": "Experto +5 [3]",
+   "nombre_en": "Expert Jewel[3]",
+   "nombre_jp": "達人珠【３】",
+   "rareza": 5,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 12,
+     "nombre_es": "Experto",
+     "nombre_en": "Expert",
+     "puntos": 5
+    },
+    {
+     "id": 43,
+     "nombre_es": "R. dragón",
+     "nombre_en": "Dragon Res",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pua Akantor",
+     "material_en": "Akantor Spike",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Concha Hapu+",
+     "material_en": "Hapurubokka Cpc",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "nombre_es": "Atq espec.+1[1]",
+   "nombre_en": "SpcialAtkJwl[1]",
+   "nombre_jp": "特攻珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 27,
+     "nombre_es": "Atq espec.",
+     "nombre_en": "Status",
+     "puntos": 1
+    },
+    {
+     "id": 28,
+     "nombre_es": "Atq. Elem.",
+     "nombre_en": "Elemental",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Ala de Bnahabra",
+     "material_en": "Bnahabra Wing",
+     "cantidad": 3
+    },
+    {
+     "material_es": "Púa Bnahabra",
+     "material_en": "Bnahabra Stingr",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Bnahabra+",
+     "material_en": "Bnahabra Carpce",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Filete Gourmet",
+     "material_en": "Quality Fin",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "nombre_es": "Atq espec.+3[2]",
+   "nombre_en": "SpcialAtkJwl[2]",
+   "nombre_jp": "特攻珠【２】",
+   "rareza": 5,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 27,
+     "nombre_es": "Atq espec.",
+     "nombre_en": "Status",
+     "puntos": 3
+    },
+    {
+     "id": 28,
+     "nombre_es": "Atq. Elem.",
+     "nombre_en": "Elemental",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Mist+",
+     "material_en": "Gigginox Claw+",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Caldo monstruo",
+     "material_en": "Monster Broth",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "nombre_es": "Atq. Elem.+1[1]",
+   "nombre_en": "Element Jwl[1]",
+   "nombre_jp": "属攻珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 28,
+     "nombre_es": "Atq. Elem.",
+     "nombre_en": "Elemental",
+     "puntos": 1
+    },
+    {
+     "id": 27,
+     "nombre_es": "Atq espec.",
+     "nombre_en": "Status",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Alatreon",
+     "material_en": "Alatreon Shell",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "nombre_es": "Atq. Elem.+4[3]",
+   "nombre_en": "Element Jwl[3]",
+   "nombre_jp": "属攻珠【３】",
+   "rareza": 6,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 28,
+     "nombre_es": "Atq. Elem.",
+     "nombre_en": "Elemental",
+     "puntos": 4
+    },
+    {
+     "id": 27,
+     "nombre_es": "Atq espec.",
+     "nombre_en": "Status",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Alatreon",
+     "material_en": "Alatreon Claw",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Con. carg. Jin+",
+     "material_en": "LightningCarpce",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "nombre_es": "Fuego Inc +1[1]",
+   "nombre_en": "Fire Atk Jwl[1]",
+   "nombre_jp": "火炎珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 87,
+     "nombre_es": "Fuego Inc",
+     "nombre_en": "Fire Atk",
+     "puntos": 1
+    },
+    {
+     "id": 88,
+     "nombre_es": "Agua Inc",
+     "nombre_en": "Water Atk",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Rathian",
+     "material_en": "Rathian Scale",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "nombre_es": "Fuego Inc +3[2]",
+   "nombre_en": "Fire Atk Jwl[2]",
+   "nombre_jp": "火炎珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 87,
+     "nombre_es": "Fuego Inc",
+     "nombre_en": "Fire Atk",
+     "puntos": 3
+    },
+    {
+     "id": 88,
+     "nombre_es": "Agua Inc",
+     "nombre_en": "Water Atk",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa infernal",
+     "material_en": "Inferno Sac",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cap. Rangu+",
+     "material_en": "Rangurotora Cpc",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "nombre_es": "Agua Inc +1 [1]",
+   "nombre_en": "WaterAtk Jwl[1]",
+   "nombre_jp": "流水珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 88,
+     "nombre_es": "Agua Inc",
+     "nombre_en": "Water Atk",
+     "puntos": 1
+    },
+    {
+     "id": 89,
+     "nombre_es": "Trueno Inc",
+     "nombre_en": "Thundr Atk",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Lud. Real",
+     "material_en": "RyalLudrthCrest",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "nombre_es": "Agua Inc +3 [2]",
+   "nombre_en": "WaterAtk Jwl[2]",
+   "nombre_jp": "流水珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 88,
+     "nombre_es": "Agua Inc",
+     "nombre_en": "Water Atk",
+     "puntos": 3
+    },
+    {
+     "id": 89,
+     "nombre_es": "Trueno Inc",
+     "nombre_en": "Thundr Atk",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Fluido Colorido",
+     "material_en": "Chromatic Fluid",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Esc. Ludroth P.",
+     "material_en": "PurpRylLdrthScl",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "nombre_es": "Trueno Inc+1[1]",
+   "nombre_en": "ThndrAtk Jwl[1]",
+   "nombre_jp": "雷光珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 89,
+     "nombre_es": "Trueno Inc",
+     "nombre_en": "Thundr Atk",
+     "puntos": 1
+    },
+    {
+     "id": 90,
+     "nombre_es": "Hielo Inc",
+     "nombre_en": "Ice Attack",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Mist.",
+     "material_en": "Gigginox Claw",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bicho eléctrico",
+     "material_en": "Thunderbug",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "nombre_es": "Trueno Inc+3[2]",
+   "nombre_en": "ThndrAtk Jwl[2]",
+   "nombre_jp": "雷光珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 89,
+     "nombre_es": "Trueno Inc",
+     "nombre_en": "Thundr Atk",
+     "puntos": 3
+    },
+    {
+     "id": 90,
+     "nombre_es": "Hielo Inc",
+     "nombre_en": "Ice Attack",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa de trueno",
+     "material_en": "Thunder Sac",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Esc. Qurup. R.",
+     "material_en": "Red Qurpeco Scl",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "nombre_es": "Hielo Inc +1[1]",
+   "nombre_en": "Ice Atk Jwl[1]",
+   "nombre_jp": "氷結珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 90,
+     "nombre_es": "Hielo Inc",
+     "nombre_en": "Ice Attack",
+     "puntos": 1
+    },
+    {
+     "id": 87,
+     "nombre_es": "Fuego Inc",
+     "nombre_en": "Fire Atk",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel G. Baggi",
+     "material_en": "Grt Baggi Hide",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "nombre_es": "Hielo Inc +3[2]",
+   "nombre_en": "Ice Atk Jwl[2]",
+   "nombre_jp": "氷結珠【２】",
+   "rareza": 5,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 90,
+     "nombre_es": "Hielo Inc",
+     "nombre_en": "Ice Attack",
+     "puntos": 3
+    },
+    {
+     "id": 87,
+     "nombre_es": "Fuego Inc",
+     "nombre_en": "Fire Atk",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Barro Congelado",
+     "material_en": "Frozen Mucus",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Esc. Urukususu+",
+     "material_en": "Urksu Hrd Belly",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "nombre_es": "Dragón Inc+1[1]",
+   "nombre_en": "DragnAtk Jwl[1]",
+   "nombre_jp": "破龍珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 6,
+   "habilidades": [
+    {
+     "id": 91,
+     "nombre_es": "Dragon Inc",
+     "nombre_en": "Dragon Atk",
+     "puntos": 1
+    },
+    {
+     "id": 27,
+     "nombre_es": "Atq espec.",
+     "nombre_en": "Status",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Mohran",
+     "material_en": "Jhen Mohran Scl",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "nombre_es": "Dragón Inc+3[2]",
+   "nombre_en": "DragnAtk Jwl[2]",
+   "nombre_jp": "破龍珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 91,
+     "nombre_es": "Dragon Inc",
+     "nombre_en": "Dragon Atk",
+     "puntos": 3
+    },
+    {
+     "id": 27,
+     "nombre_es": "Atq espec.",
+     "nombre_en": "Status",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hueso Drg. Anc.",
+     "material_en": "Ancnt Drgn Bone",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Capar. Rathalos",
+     "material_en": "Rathalos Carpce",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "nombre_es": "Aguijón +1 [1]",
+   "nombre_en": "DeblitateJwl[1]",
+   "nombre_jp": "痛撃珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 94,
+     "nombre_es": "Aguijón",
+     "nombre_en": "Debilitate",
+     "puntos": 1
+    },
+    {
+     "id": 7,
+     "nombre_es": "Salud",
+     "nombre_en": "Health",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cincha Rathalos",
+     "material_en": "Rathalos Webbng",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Púa de Rathian",
+     "material_en": "Rathian Spike",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Rathalos+",
+     "material_en": "Rathalos Scale+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "nombre_es": "Aguijón +4 [3]",
+   "nombre_en": "DeblitateJwl[3]",
+   "nombre_jp": "痛撃珠【３】",
+   "rareza": 6,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 94,
+     "nombre_es": "Aguijón",
+     "nombre_en": "Debilitate",
+     "puntos": 4
+    },
+    {
+     "id": 7,
+     "nombre_es": "Salud",
+     "nombre_en": "Health",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Colm Akantor",
+     "material_en": "Akantor Fang",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Rathalos Ruby",
+     "material_en": "Rathalos Ruby",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "nombre_es": "Golpe Pes.+1[1]",
+   "nombre_en": "Slam Jewel[1]",
+   "nombre_jp": "重撃珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 6,
+   "habilidades": [
+    {
+     "id": 95,
+     "nombre_es": "GolpePes.",
+     "nombre_en": "Slam",
+     "puntos": 1
+    },
+    {
+     "id": 12,
+     "nombre_es": "Experto",
+     "nombre_en": "Expert",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Maza Doboru",
+     "material_en": "Doboru Kelp",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Concha Doboru",
+     "material_en": "Doboru Shell",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Musgo Doboru+",
+     "material_en": "Mossy Carapace+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "nombre_es": "Golpe Pes.+4[3]",
+   "nombre_en": "Slam Jewel[3]",
+   "nombre_jp": "重撃珠【３】",
+   "rareza": 6,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 95,
+     "nombre_es": "GolpePes.",
+     "nombre_en": "Slam",
+     "puntos": 4
+    },
+    {
+     "id": 12,
+     "nombre_es": "Experto",
+     "nombre_en": "Expert",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Ukanlos",
+     "material_en": "Ukanlos Claw",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Rathian Ruby",
+     "material_en": "Rathian Ruby",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "nombre_es": "Carga +1 [1]",
+   "nombre_en": "Ammo Box Jwl[1]",
+   "nombre_jp": "装填珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 6,
+   "habilidades": [
+    {
+     "id": 59,
+     "nombre_es": "Carga",
+     "nombre_en": "Loading",
+     "puntos": 1
+    },
+    {
+     "id": 17,
+     "nombre_es": "Vel.recarg",
+     "nombre_en": "Reload Spd",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Brazal Mohran",
+     "material_en": "Jhen Mohran Arm",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Tigrex",
+     "material_en": "Tigrex Claw",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pelo Deviljho",
+     "material_en": "Dviljho Skl Shl",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "nombre_es": "Carga +4 [3]",
+   "nombre_en": "Ammo Box Jwl[3]",
+   "nombre_jp": "装填珠【３】",
+   "rareza": 4,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 59,
+     "nombre_es": "Carga",
+     "nombre_en": "Loading",
+     "puntos": 4
+    },
+    {
+     "id": 17,
+     "nombre_es": "Vel.recarg",
+     "nombre_en": "Reload Spd",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Brazal Mohran+",
+     "material_en": "Jhen Mhran Arm+",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piedra de Wyvern",
+     "material_en": "Wyvern Stone",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "nombre_es": "CargaRápid+1[1]",
+   "nombre_en": "FastChargJwl[1]",
+   "nombre_jp": "短縮珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 70,
+     "nombre_es": "CargaRápid",
+     "nombre_en": "FastCharge",
+     "puntos": 1
+    },
+    {
+     "id": 67,
+     "nombre_es": "Yoga",
+     "nombre_en": "Constitutn",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Hapu",
+     "material_en": "Hapurubokka Clw",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Lomo Barroth",
+     "material_en": "Barroth Spine",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Tigrex+",
+     "material_en": "Tigrex Scale+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "nombre_es": "CargaRápid+4[3]",
+   "nombre_en": "FastChargJwl[3]",
+   "nombre_jp": "短縮珠【３】",
+   "rareza": 4,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 70,
+     "nombre_es": "CargaRápid",
+     "nombre_en": "FastCharge",
+     "puntos": 4
+    },
+    {
+     "id": 67,
+     "nombre_es": "Yoga",
+     "nombre_en": "Constitutn",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cap. Mohran",
+     "material_en": "Jhen Mohran Cpc",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cap. Bari. Deser",
+     "material_en": "SandBariothShl",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "nombre_es": "Determin. +1[1]",
+   "nombre_en": "Unlock Jewel[1]",
+   "nombre_jp": "全開珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 84,
+     "nombre_es": "Determin.",
+     "nombre_en": "Awaken",
+     "puntos": 1
+    },
+    {
+     "id": 6,
+     "nombre_es": "Sentido",
+     "nombre_en": "Sense",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cuerno Jinouga",
+     "material_en": "Jinouga Horn",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Púa Barioth",
+     "material_en": "Barioth Spike",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cuerno Jinouga+",
+     "material_en": "Jinouga Horn+",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "nombre_es": "Determin. +3[2]",
+   "nombre_en": "Unlock Jewel[2]",
+   "nombre_jp": "全開珠【２】",
+   "rareza": 6,
+   "ranuras": 2,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 84,
+     "nombre_es": "Determin.",
+     "nombre_en": "Awaken",
+     "puntos": 3
+    },
+    {
+     "id": 6,
+     "nombre_es": "Sentido",
+     "nombre_en": "Sense",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cuerno Amatsu",
+     "material_en": "Amatsu Horn",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pelo Naruga Jade",
+     "material_en": "Grn Narga Pelt",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "nombre_es": "KO +1 [1]",
+   "nombre_en": "KO Jewel[1]",
+   "nombre_jp": "ＫＯ珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 96,
+     "nombre_es": "KO",
+     "nombre_en": "KO",
+     "puntos": 1
+    },
+    {
+     "id": 70,
+     "nombre_es": "CargaRápid",
+     "nombre_en": "FastCharge",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hueso monstruo+",
+     "material_en": "Monster Bone+",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Concha Rhenoplos",
+     "material_en": "Rhnplos Skl Shl",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "nombre_es": "KO +3 [2]",
+   "nombre_en": "KO Jewel[2]",
+   "nombre_jp": "ＫＯ珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 3,
+   "req_7estrellas": 6,
+   "habilidades": [
+    {
+     "id": 96,
+     "nombre_es": "KO",
+     "nombre_en": "KO",
+     "puntos": 3
+    },
+    {
+     "id": 70,
+     "nombre_es": "CargaRápid",
+     "nombre_en": "FastCharge",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Lomo Diablos",
+     "material_en": "Diablos Spine",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Gran Mariposa",
+     "material_en": "Swallowtail",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hueso sólido",
+     "material_en": "Stout Bone",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "nombre_es": "Atq.Fatiga+1[1]",
+   "nombre_en": "FatigeAtkJwl[1]",
+   "nombre_jp": "奪気珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 97,
+     "nombre_es": "Atq.Fatiga",
+     "nombre_en": "FatigueAtk",
+     "puntos": 1
+    },
+    {
+     "id": 58,
+     "nombre_es": "Resist.",
+     "nombre_en": "Stamina",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Barroth",
+     "material_en": "Barroth Claw",
+     "cantidad": 1
+    },
+    {
+     "material_es": "H. monstr. med.",
+     "material_en": "Med Mnster Bone",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "nombre_es": "Atq.Fatiga+3[2]",
+   "nombre_en": "FatigeAtkJwl[2]",
+   "nombre_jp": "奪気珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 2,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 97,
+     "nombre_es": "Atq.Fatiga",
+     "nombre_en": "FatigueAtk",
+     "puntos": 3
+    },
+    {
+     "id": 58,
+     "nombre_es": "Resist.",
+     "nombre_en": "Stamina",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pua Naruga",
+     "material_en": "Narga TailSpike",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Ticket Spa",
+     "material_en": "HotSpringTicket",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Barroth+",
+     "material_en": "Barroth Claw+",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "nombre_es": "Potencial +1[1]",
+   "nombre_en": "PotentialJwl[1]",
+   "nombre_jp": "底力珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 6,
+   "habilidades": [
+    {
+     "id": 56,
+     "nombre_es": "Potencial",
+     "nombre_en": "Potential",
+     "puntos": 1
+    },
+    {
+     "id": 34,
+     "nombre_es": "Protección",
+     "nombre_en": "Protection",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Musgo Doboru",
+     "material_en": "Mossy Carapace",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "nombre_es": "Potencial +3[2]",
+   "nombre_en": "PotentialJwl[2]",
+   "nombre_jp": "底力珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 56,
+     "nombre_es": "Potencial",
+     "nombre_en": "Potential",
+     "puntos": 3
+    },
+    {
+     "id": 34,
+     "nombre_es": "Protección",
+     "nombre_en": "Protection",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Lomo Barroth H.",
+     "material_en": "IceBarrothSpine",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Ore. Urukususu+",
+     "material_en": "Urukusu Lng Ear",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "nombre_es": "Sobreviv. +1[1]",
+   "nombre_en": "AdversityJwl[1]",
+   "nombre_jp": "逆境珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 73,
+     "nombre_es": "Sobreviv.",
+     "nombre_en": "Adversity",
+     "puntos": 1
+    },
+    {
+     "id": 52,
+     "nombre_es": "Niv. recup",
+     "nombre_en": "Rec Level",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Call to Arms",
+     "material_en": "Call to Arms",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "nombre_es": "Sobreviv. +3[2]",
+   "nombre_en": "AdversityJwl[2]",
+   "nombre_jp": "逆境珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 4,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 73,
+     "nombre_es": "Sobreviv.",
+     "nombre_en": "Adversity",
+     "puntos": 3
+    },
+    {
+     "id": 52,
+     "nombre_es": "Niv. recup",
+     "nombre_en": "Rec Level",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Wht Raven Quill",
+     "material_en": "Wht Raven Quill",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "nombre_es": "SubFueBomb+2[1]",
+   "nombre_en": "BombrdierJwl[1]",
+   "nombre_jp": "爆師珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 29,
+     "nombre_es": "SubFueBomb",
+     "nombre_en": "BombStrUp",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Silex",
+     "material_en": "Flintstone",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel G. Jaggi",
+     "material_en": "Grt Jaggi Hide",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "nombre_es": "Cuerno +2 [1]",
+   "nombre_en": "Fife Jewel[1]",
+   "nombre_jp": "鼓笛珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 82,
+     "nombre_es": "Cuerno",
+     "nombre_en": "Horn",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pico Extraño",
+     "material_en": "Queer Beak",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Flauta",
+     "material_en": "Flute",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "nombre_es": "Artilleria+2[1]",
+   "nombre_en": "Howitzer Jwl[1]",
+   "nombre_jp": "砲術珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 83,
+     "nombre_es": "Artillería",
+     "nombre_en": "Gunnery",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Isio",
+     "material_en": "Isisium Ore",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bomba barr. gr.+",
+     "material_en": "Lg Barrel-Bomb+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "nombre_es": "Defensa +1 [1]",
+   "nombre_en": "Defense Jwl[1]",
+   "nombre_jp": "防御珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 33,
+     "nombre_es": "Defensa",
+     "nombre_en": "Defense",
+     "puntos": 1
+    },
+    {
+     "id": 32,
+     "nombre_es": "Ataque",
+     "nombre_en": "Attack",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cap. Aoashira",
+     "material_en": "Aoashira Shell",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Semilla armadura",
+     "material_en": "Armor Seed",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "nombre_es": "Defensa +3 [2]",
+   "nombre_en": "Defense Jwl[2]",
+   "nombre_jp": "防御珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 2,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 33,
+     "nombre_es": "Defensa",
+     "nombre_en": "Defense",
+     "puntos": 3
+    },
+    {
+     "id": 32,
+     "nombre_es": "Ataque",
+     "nombre_en": "Attack",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Concha Uragaan",
+     "material_en": "Uragaan Shell",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Piel de armadura",
+     "material_en": "Armorskin",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Braz. Aoashira+",
+     "material_en": "Aoashira Arm+",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Megapiel armad.",
+     "material_en": "Mega Armorskin",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "nombre_es": "Res. Plaga+1[1]",
+   "nombre_en": "Blight Jewel[1]",
+   "nombre_jp": "属耐珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 72,
+     "nombre_es": "Res. Plaga",
+     "nombre_en": "Blight Res",
+     "puntos": 1
+    },
+    {
+     "id": 7,
+     "nombre_es": "Salud",
+     "nombre_en": "Health",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Placa Alatreon",
+     "material_en": "Alatreon Plate",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "nombre_es": "Res. Plaga+4[3]",
+   "nombre_en": "Blight Jewel[3]",
+   "nombre_jp": "属耐珠【３】",
+   "rareza": 5,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 72,
+     "nombre_es": "Res. Plaga",
+     "nombre_en": "Blight Res",
+     "puntos": 4
+    },
+    {
+     "id": 7,
+     "nombre_es": "Salud",
+     "nombre_en": "Health",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cortacielos",
+     "material_en": "Alatreon Horn+",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "nombre_es": "R. Fuego +1 [1]",
+   "nombre_en": "Inferno Jwl[1]",
+   "nombre_jp": "耐火珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 39,
+     "nombre_es": "R. fuego",
+     "nombre_en": "Fire Res",
+     "puntos": 1
+    },
+    {
+     "id": 40,
+     "nombre_es": "R. agua",
+     "nombre_en": "Water Res",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hierba de fuego",
+     "material_en": "Fire Herb",
+     "cantidad": 5
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "nombre_es": "R. Fuego +2 [1]",
+   "nombre_en": "Crimson Jwl[1]",
+   "nombre_jp": "制火珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 39,
+     "nombre_es": "R. fuego",
+     "nombre_en": "Fire Res",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa de llama",
+     "material_en": "Flame Sac",
+     "cantidad": 2
+    },
+    {
+     "material_es": "H. monstr. gr.",
+     "material_en": "Lg Monster Bone",
+     "cantidad": 3
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "nombre_es": "R. Agua +1 [1]",
+   "nombre_en": "Stream Jewel[1]",
+   "nombre_jp": "耐水珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 40,
+     "nombre_es": "R. agua",
+     "nombre_en": "Water Res",
+     "puntos": 1
+    },
+    {
+     "id": 41,
+     "nombre_es": "R. trueno",
+     "nombre_en": "ThunderRes",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Caballa cuchillo",
+     "material_en": "Knife Mackerel",
+     "cantidad": 5
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "nombre_es": "R. Agua +2 [1]",
+   "nombre_en": "Torrent Jwl[1]",
+   "nombre_jp": "制水珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 40,
+     "nombre_es": "R. agua",
+     "nombre_en": "Water Res",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa de Agua",
+     "material_en": "Aqua Sac",
+     "cantidad": 2
+    },
+    {
+     "material_es": "H. monstr. gr.",
+     "material_en": "Lg Monster Bone",
+     "cantidad": 3
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "nombre_es": "R. Trueno +1[1]",
+   "nombre_en": "Thunder Jwl[1]",
+   "nombre_jp": "耐雷珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 41,
+     "nombre_es": "R. trueno",
+     "nombre_en": "ThunderRes",
+     "puntos": 1
+    },
+    {
+     "id": 42,
+     "nombre_es": "R. hielo",
+     "nombre_en": "Ice Res",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bicho eléctrico",
+     "material_en": "Thunderbug",
+     "cantidad": 3
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "nombre_es": "R. Trueno +2[1]",
+   "nombre_en": "LightningJwl[1]",
+   "nombre_jp": "制雷珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 41,
+     "nombre_es": "R. trueno",
+     "nombre_en": "ThunderRes",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Con. carg. Jin.",
+     "material_en": "Static Carapace",
+     "cantidad": 1
+    },
+    {
+     "material_es": "H. monstr. gr.",
+     "material_en": "Lg Monster Bone",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "nombre_es": "R. Hielo +1 [1]",
+   "nombre_en": "Freeze Jewel[1]",
+   "nombre_jp": "耐氷珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 42,
+     "nombre_es": "R. hielo",
+     "nombre_en": "Ice Res",
+     "puntos": 1
+    },
+    {
+     "id": 39,
+     "nombre_es": "R. fuego",
+     "nombre_en": "Fire Res",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cristal hielo",
+     "material_en": "Ice Crystal",
+     "cantidad": 5
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "nombre_es": "R. Hielo +2 [1]",
+   "nombre_en": "GlacierJwl[1]",
+   "nombre_jp": "制氷珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 42,
+     "nombre_es": "R. hielo",
+     "nombre_en": "Ice Res",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Urukususu",
+     "material_en": "Urukusu Claw",
+     "cantidad": 2
+    },
+    {
+     "material_es": "H. monstr. gr.",
+     "material_en": "Lg Monster Bone",
+     "cantidad": 3
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "nombre_es": "R. Dragón +1[1]",
+   "nombre_en": "Slayer Jewel[1]",
+   "nombre_jp": "耐龍珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 43,
+     "nombre_es": "R. dragón",
+     "nombre_en": "Dragon Res",
+     "puntos": 1
+    },
+    {
+     "id": 1,
+     "nombre_es": "Veneno",
+     "nombre_en": "Poison",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Semilla dragón",
+     "material_en": "Dragon Seed",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "nombre_es": "R. Dragón +2[1]",
+   "nombre_en": "Extinction Jwl[1]",
+   "nombre_jp": "制龍珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 43,
+     "nombre_es": "R. dragón",
+     "nombre_en": "Dragon Res",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hueso Drg. Anc.",
+     "material_en": "Ancnt Drgn Bone",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hueso Fuerte",
+     "material_en": "Shrp Mnster Bne",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "nombre_es": "Protección+1[1]",
+   "nombre_en": "Protectn Jwl[1]",
+   "nombre_jp": "加護珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 34,
+     "nombre_es": "Protección",
+     "nombre_en": "Protection",
+     "puntos": 1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Concha Rathian",
+     "material_en": "Rathian Shell",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "nombre_es": "Protección+2[1]",
+   "nombre_en": "DvnePrtctJwl[1]",
+   "nombre_jp": "神護珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 34,
+     "nombre_es": "Protección",
+     "nombre_en": "Protection",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cap. Rathian do.",
+     "material_en": "Gld Rathian Cpc",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Ticket Yukumo",
+     "material_en": "Yukumo Ticket",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "nombre_es": "Salud +2 [1]",
+   "nombre_en": "Health Jewel[1]",
+   "nombre_jp": "体力珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 7,
+     "nombre_es": "Salud",
+     "nombre_en": "Health",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Bulldrome",
+     "material_en": "Bulldrome Hide",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "nombre_es": "Vel. recup+1[1]",
+   "nombre_en": "FeelGood Jwl[1]",
+   "nombre_jp": "早復珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 8,
+     "nombre_es": "Vel. recup",
+     "nombre_en": "Rec Speed",
+     "puntos": 1
+    },
+    {
+     "id": 61,
+     "nombre_es": "Comer",
+     "nombre_en": "Eating",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Jaggi",
+     "material_en": "Jaggi Hide",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "nombre_es": "Vel. recup+3[2]",
+   "nombre_en": "FeelGood Jwl[2]",
+   "nombre_jp": "早復珠【２】",
+   "rareza": 5,
+   "ranuras": 2,
+   "req_hr": 1,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 8,
+     "nombre_es": "Vel. recup",
+     "nombre_en": "Rec Speed",
+     "puntos": 3
+    },
+    {
+     "id": 61,
+     "nombre_es": "Comer",
+     "nombre_en": "Eating",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Misteriosa",
+     "material_en": "Gigginox Hide",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Extracto pálido",
+     "material_en": "Pale Extract",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel G. Baggi+",
+     "material_en": "Grt Baggi Hide+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "nombre_es": "Niv. recup+1[1]",
+   "nombre_en": "Cure Jewel[1]",
+   "nombre_jp": "治癒珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 52,
+     "nombre_es": "Niv. recup",
+     "nombre_en": "Rec Level",
+     "puntos": 1
+    },
+    {
+     "id": 8,
+     "nombre_es": "Vel. recup",
+     "nombre_en": "Rec Speed",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Qurupeco",
+     "material_en": "Qurupeco Scale",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cuerno de Kelbi",
+     "material_en": "Kelbi Horn",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "nombre_es": "Niv. recup+3[2]",
+   "nombre_en": "Cure Jewel[2]",
+   "nombre_jp": "治癒珠【２】",
+   "rareza": 6,
+   "ranuras": 2,
+   "req_hr": 4,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 52,
+     "nombre_es": "Niv. recup",
+     "nombre_en": "Rec Level",
+     "puntos": 3
+    },
+    {
+     "id": 8,
+     "nombre_es": "Vel. recup",
+     "nombre_en": "Rec Speed",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Esc. Qurupeco+",
+     "material_en": "Qurupeco Scale+",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Poción antigua",
+     "material_en": "Ancient Potion",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "nombre_es": "Evadir +1 [1]",
+   "nombre_en": "Evade Jewel[1]",
+   "nombre_jp": "回避珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 55,
+     "nombre_es": "Evadir",
+     "nombre_en": "Evasion",
+     "puntos": 1
+    },
+    {
+     "id": 7,
+     "nombre_es": "Salud",
+     "nombre_en": "Health",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Esc. Urukususu",
+     "material_en": "Urukusu Belly",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Escar. asesino",
+     "material_en": "Killer Beetle",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Ala Naruga+",
+     "material_en": "Nargacuga Wing+",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "nombre_es": "Evadir +3 [2]",
+   "nombre_en": "Evade Jewel[2]",
+   "nombre_jp": "回避珠【２】",
+   "rareza": 6,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 55,
+     "nombre_es": "Evadir",
+     "nombre_en": "Evasion",
+     "puntos": 3
+    },
+    {
+     "id": 7,
+     "nombre_es": "Salud",
+     "nombre_en": "Health",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pelo Bari. Deser",
+     "material_en": "SandBariothPlt",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Hebra Urukususu",
+     "material_en": "Urukusu Pelt+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "nombre_es": "Dis.Evadir+1[1]",
+   "nombre_en": "Jump Jewel[1]",
+   "nombre_jp": "跳躍珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 64,
+     "nombre_es": "Dis.Evadir",
+     "nombre_en": "Evade Dist",
+     "puntos": 1
+    },
+    {
+     "id": 7,
+     "nombre_es": "Salud",
+     "nombre_en": "Health",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Naruga",
+     "material_en": "Black Narga Plt",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Ala de Bnahabra",
+     "material_en": "Bnahabra Wing",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Capar. Barioth+",
+     "material_en": "Barioth Carapce",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "nombre_es": "Dis.Evadir+4[3]",
+   "nombre_en": "Jump Jewel[3]",
+   "nombre_jp": "跳躍珠【３】",
+   "rareza": 5,
+   "ranuras": 3,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 64,
+     "nombre_es": "Dis.Evadir",
+     "nombre_en": "Evade Dist",
+     "puntos": 4
+    },
+    {
+     "id": 7,
+     "nombre_es": "Salud",
+     "nombre_en": "Health",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Ala Naruga Jade",
+     "material_en": "Grn Narga Wing",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Ala Qurupeco",
+     "material_en": "Qurupeco Wing",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "nombre_es": "Vel.Guarda+1[1]",
+   "nombre_en": "Sheathe Jwl[1]",
+   "nombre_jp": "速納珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 98,
+     "nombre_es": "Vel.Guarda",
+     "nombre_en": "Sheathe",
+     "puntos": 1
+    },
+    {
+     "id": 13,
+     "nombre_es": "Afilador",
+     "nombre_en": "Sharpener",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Ostra Unari",
+     "material_en": "Shellfish",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa Altharot",
+     "material_en": "Altarth Abdomen",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Jaggi+",
+     "material_en": "Jaggi Scale+",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Ticket Bebida",
+     "material_en": "Drink Ticket",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "nombre_es": "Vel.Guarda+3[2]",
+   "nombre_en": "Sheathe Jwl[2]",
+   "nombre_jp": "速納珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 98,
+     "nombre_es": "Vel.Guarda",
+     "nombre_en": "Sheathe",
+     "puntos": 3
+    },
+    {
+     "id": 13,
+     "nombre_es": "Afilador",
+     "nombre_en": "Sharpener",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Caparaz. Diablos",
+     "material_en": "Diablos Carapce",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa Altharot+",
+     "material_en": "Quality Abdomen",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "nombre_es": "TrampaRap.+2[1]",
+   "nombre_en": "TrapMastrJwl[1]",
+   "nombre_jp": "罠師珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 66,
+     "nombre_es": "TrampaRap.",
+     "nombre_en": "SpeedSetup",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cuero Suave",
+     "material_en": "Glossy Hide",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Trampa choque",
+     "material_en": "Shock Trap",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "nombre_es": "Comer +1 [1]",
+   "nombre_en": "FastEaterJwl[1]",
+   "nombre_jp": "早食珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 61,
+     "nombre_es": "Comer",
+     "nombre_en": "Eating",
+     "puntos": 1
+    },
+    {
+     "id": 52,
+     "nombre_es": "Niv. recup",
+     "nombre_en": "Rec Level",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Hapu",
+     "material_en": "Hapurbokka Hide",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Brazal Aoashira",
+     "material_en": "Aoashira Arm",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Hapu+",
+     "material_en": "Haprbokka Hide+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "nombre_es": "Comer +4 [3]",
+   "nombre_en": "FastEaterJwl[3]",
+   "nombre_jp": "早食珠【３】",
+   "rareza": 4,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 61,
+     "nombre_es": "Comer",
+     "nombre_en": "Eating",
+     "puntos": 4
+    },
+    {
+     "id": 52,
+     "nombre_es": "Niv. recup",
+     "nombre_en": "Rec Level",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Colm. Deviljho",
+     "material_en": "Deviljho Fang",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Colmillo Tigrex+",
+     "material_en": "Tigrex Fang+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "nombre_es": "Resist. +1 [1]",
+   "nombre_en": "Marathon Jwl[1]",
+   "nombre_jp": "強走珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 58,
+     "nombre_es": "Resist.",
+     "nombre_en": "Stamina",
+     "puntos": 1
+    },
+    {
+     "id": 30,
+     "nombre_es": "Hambre",
+     "nombre_en": "Hunger",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Gar. Lud. Real",
+     "material_en": "RoyalLudrothClw",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Megazumo",
+     "material_en": "Mega Juice",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Esponj. P.",
+     "material_en": "SpongyPurplHide",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "nombre_es": "Resist. +4 [3]",
+   "nombre_en": "Marathon Jwl[3]",
+   "nombre_jp": "強走珠【３】",
+   "rareza": 4,
+   "ranuras": 3,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 58,
+     "nombre_es": "Resist.",
+     "nombre_en": "Stamina",
+     "puntos": 4
+    },
+    {
+     "id": 30,
+     "nombre_es": "Hambre",
+     "nombre_en": "Hunger",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Esc. Naruga Jade",
+     "material_en": "Green Narga Scl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Esponjosa+",
+     "material_en": "Spongy Hide+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "nombre_es": "Yoga +1 [1]",
+   "nombre_en": "Constutn Jwl[1]",
+   "nombre_jp": "体術珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 67,
+     "nombre_es": "Yoga",
+     "nombre_en": "Constitutn",
+     "puntos": 1
+    },
+    {
+     "id": 58,
+     "nombre_es": "Resist.",
+     "nombre_en": "Stamina",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pico Furogi",
+     "material_en": "Regal Snout",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Esc. Furogi",
+     "material_en": "Froggi Scale",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pelaje Barioth+",
+     "material_en": "Barioth Pelt+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "nombre_es": "Yoga +3 [2]",
+   "nombre_en": "Constutn Jwl[2]",
+   "nombre_jp": "体術珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 67,
+     "nombre_es": "Yoga",
+     "nombre_en": "Constitutn",
+     "puntos": 3
+    },
+    {
+     "id": 58,
+     "nombre_es": "Resist.",
+     "nombre_en": "Stamina",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Aleta Agnaktor+",
+     "material_en": "Agnaktor Fin+",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel G. Furogi+",
+     "material_en": "Grt Frggi Hide+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "nombre_es": "Rec.Resist+1[1]",
+   "nombre_en": "WillRecovJwl[1]",
+   "nombre_jp": "早気珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 99,
+     "nombre_es": "Rec.Resist",
+     "nombre_en": "Will Recov",
+     "puntos": 1
+    },
+    {
+     "id": 55,
+     "nombre_es": "Evadir",
+     "nombre_en": "Evasion",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Naruga",
+     "material_en": "Narga Scale",
+     "cantidad": 1
+    },
+    {
+     "material_es": "H. monstr. med.",
+     "material_en": "Med Mnster Bone",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Esc. Rhenoplos+",
+     "material_en": "Rhenoplos Crpce",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Ticket Spa",
+     "material_en": "HotSpringTicket",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "nombre_es": "Rec.Resist+3[2]",
+   "nombre_en": "WillRecovJwl[2]",
+   "nombre_jp": "早気珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 99,
+     "nombre_es": "Rec.Resist",
+     "nombre_en": "Will Recov",
+     "puntos": 3
+    },
+    {
+     "id": 55,
+     "nombre_es": "Evadir",
+     "nombre_en": "Evasion",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Colmillo Naruga+",
+     "material_en": "Nargacuga Fang+",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hueso Fuerte",
+     "material_en": "Shrp Mnster Bne",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "nombre_es": "Hambre +2 [1]",
+   "nombre_en": "PickyEatrJwl[1]",
+   "nombre_jp": "無食珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 30,
+     "nombre_es": "Hambre",
+     "nombre_en": "Hunger",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Colm. Bulldrome",
+     "material_en": "Bulldrome Tusk",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Filete al punto",
+     "material_en": "Well-Done Steak",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "nombre_es": "Glotoneria+2[1]",
+   "nombre_en": "Fatso Jewel[1]",
+   "nombre_jp": "食漢珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 31,
+     "nombre_es": "Glotoneria",
+     "nombre_en": "Gluttony",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hueso gigante",
+     "material_en": "Giant Bone",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "nombre_es": "Destino +1 [1]",
+   "nombre_en": "Fate Jewel[1]",
+   "nombre_jp": "運気珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 4,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 50,
+     "nombre_es": "Destino",
+     "nombre_en": "Fate",
+     "puntos": 1
+    },
+    {
+     "id": 49,
+     "nombre_es": "Capricho",
+     "nombre_en": "Whim",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Gema ave Wyvern",
+     "material_en": "BrdWyvern Stone",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Huevo Plateado",
+     "material_en": "Silver Egg",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "nombre_es": "Destino +4 [3]",
+   "nombre_en": "Fate Jewel[3]",
+   "nombre_jp": "運気珠【３】",
+   "rareza": 5,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 50,
+     "nombre_es": "Destino",
+     "nombre_en": "Fate",
+     "puntos": 4
+    },
+    {
+     "id": 49,
+     "nombre_es": "Capricho",
+     "nombre_en": "Whim",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Púa Rathian do.",
+     "material_en": "GldRathianSpike",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Huevo Dorado",
+     "material_en": "Golden Egg",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "nombre_es": "Captura +1 [1]",
+   "nombre_en": "Rewards Jwl[1]",
+   "nombre_jp": "捕獲珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 4,
+   "req_7estrellas": 6,
+   "habilidades": [
+    {
+     "id": 68,
+     "nombre_es": "Captura",
+     "nombre_en": "Rewards",
+     "puntos": 1
+    },
+    {
+     "id": 50,
+     "nombre_es": "Destino",
+     "nombre_en": "Fate",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Recomendacion",
+     "material_en": "Commendation",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pelo Elec. Jin.",
+     "material_en": "Jinouga Pelt",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "nombre_es": "Captura +4 [3]",
+   "nombre_en": "Rewards Jwl[3]",
+   "nombre_jp": "捕獲珠【３】",
+   "rareza": 4,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 68,
+     "nombre_es": "Captura",
+     "nombre_en": "Rewards",
+     "puntos": 4
+    },
+    {
+     "id": 50,
+     "nombre_es": "Destino",
+     "nombre_en": "Fate",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Recomendacion G",
+     "material_en": "Commendation G",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Jinouga Plate",
+     "material_en": "Jinouga Plate",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "nombre_es": "Cortar +1 [1]",
+   "nombre_en": "HidecutterJwl[1]",
+   "nombre_jp": "皮剥珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 62,
+     "nombre_es": "Cortar",
+     "nombre_en": "Carving",
+     "puntos": 1
+    },
+    {
+     "id": 50,
+     "nombre_es": "Destino",
+     "nombre_en": "Fate",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Deviljho",
+     "material_en": "Deviljho Hide",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "nombre_es": "Cortar +4 [3]",
+   "nombre_en": "HidecutterJwl[3]",
+   "nombre_jp": "皮剥珠【３】",
+   "rareza": 5,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 62,
+     "nombre_es": "Cortar",
+     "nombre_en": "Carving",
+     "puntos": 4
+    },
+    {
+     "id": 50,
+     "nombre_es": "Destino",
+     "nombre_en": "Fate",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Membrana Amatsu",
+     "material_en": "Amatsu Patagium",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Gema Drg Tierra",
+     "material_en": "Jhen Mohran Jwl",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "nombre_es": "Mochilero +2[1]",
+   "nombre_en": "BackpckngJwl[1]",
+   "nombre_jp": "運搬珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 38,
+     "nombre_es": "Mochilero",
+     "nombre_en": "Backpackng",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Extracto poder",
+     "material_en": "Power Extract",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "nombre_es": "Recogida +2 [1]",
+   "nombre_en": "GatherngJwl[1]",
+   "nombre_jp": "採取珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 47,
+     "nombre_es": "Recogida",
+     "nombre_en": "Gathering",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Semilla calabaza",
+     "material_en": "Pepipo Pumpkin",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "nombre_es": "Vel. recog+2[1]",
+   "nombre_en": "GrabnDashJwl[1]",
+   "nombre_jp": "速集珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 48,
+     "nombre_es": "Vel. recog",
+     "nombre_en": "HiSpdGathr",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Semilla calabaza",
+     "material_en": "Pepipo Pumpkin",
+     "cantidad": 1
+    },
+    {
+     "material_es": "H. monstr. pq.",
+     "material_en": "Sm Monster Bone",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "nombre_es": "Capricho +2 [1]",
+   "nombre_en": "GoodLuck Jwl[1]",
+   "nombre_jp": "祝福珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 49,
+     "nombre_es": "Capricho",
+     "nombre_en": "Whim",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Mineral hierro",
+     "material_en": "Iron Ore",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "nombre_es": "Área ampl.+1[1]",
+   "nombre_en": "FriendshipJwl[1]",
+   "nombre_jp": "友愛珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 37,
+     "nombre_es": "Área ampl.",
+     "nombre_en": "Wide Area",
+     "puntos": 1
+    },
+    {
+     "id": 6,
+     "nombre_es": "Sentido",
+     "nombre_en": "Sense",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pluma Qurupeco",
+     "material_en": "Qurupeco Feathr",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Ticket Otomo",
+     "material_en": "Comrade Ticket",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pez dorado peq.",
+     "material_en": "Sm Goldenfish",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "nombre_es": "Área ampl.+3[2]",
+   "nombre_en": "FriendshipJwl[2]",
+   "nombre_jp": "友愛珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 37,
+     "nombre_es": "Área ampl.",
+     "nombre_en": "Wide Area",
+     "puntos": 3
+    },
+    {
+     "id": 6,
+     "nombre_es": "Sentido",
+     "nombre_en": "Sense",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Ala Qurupeco R.",
+     "material_en": "Red Qurpeco Wng",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Polvo de vida",
+     "material_en": "Lifepowder",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "nombre_es": "VisPsiquic+2[1]",
+   "nombre_en": "Psychic Jwl[1]",
+   "nombre_jp": "千里珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 51,
+     "nombre_es": "VisPsíquic",
+     "nombre_en": "Psychic",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pluma Colorida",
+     "material_en": "Vibrant Down",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "nombre_es": "Combinar +2 [1]",
+   "nombre_en": "ProfessorJwl[1]",
+   "nombre_jp": "博士珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 53,
+     "nombre_es": "Combinar",
+     "nombre_en": "Combo Rate",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Libro combos 1",
+     "material_en": "Book of Combos 1",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Ave Entera",
+     "material_en": "Gagua Feather",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "nombre_es": "Combinador+2[1]",
+   "nombre_en": "Armory Jewel[1]",
+   "nombre_jp": "弾製珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 54,
+     "nombre_es": "Combinador",
+     "nombre_en": "Shot Mix",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pez dorado peq.",
+     "material_en": "Sm Goldenfish",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "nombre_es": "Duración +2 [1]",
+   "nombre_en": "StayngPwrJwl[1]",
+   "nombre_jp": "持続珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 57,
+     "nombre_es": "Duración",
+     "nombre_en": "LastingPwr",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Aleta Gigante",
+     "material_en": "Large Fin",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "nombre_es": "Observar +2 [1]",
+   "nombre_en": "Perceptn Jwl[1]",
+   "nombre_jp": "観察珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 69,
+     "nombre_es": "Observar",
+     "nombre_en": "Perception",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Zuwaroposu",
+     "material_en": "Zuwaroposu Hide",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Prismáticos",
+     "material_en": "Binoculars",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "nombre_es": "Estiercol+2 [1]",
+   "nombre_en": "Dungmastr Jwl[1]",
+   "nombre_jp": "肥師珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 75,
+     "nombre_es": "Estiercol",
+     "nombre_en": "DungMaster",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bomba estiercol",
+     "material_en": "Dung Bomb",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "nombre_es": "Cazador +2 [1]",
+   "nombre_en": "Huntsman Jwl[1]",
+   "nombre_jp": "狩人珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 85,
+     "nombre_es": "Cazador",
+     "nombre_en": "Huntsman",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pez sushi",
+     "material_en": "Sushifish",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Carne cruda",
+     "material_en": "Raw Meat",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "nombre_es": "Sentido +2 [1]",
+   "nombre_en": "Ninja Jewel[1]",
+   "nombre_jp": "忍脚珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 6,
+     "nombre_es": "Sentido",
+     "nombre_en": "Sense",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Astas de Anteka",
+     "material_en": "Anteka Antlers",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "nombre_es": "Artesano +1 [1]",
+   "nombre_en": "Artisan Jwl[1]",
+   "nombre_jp": "匠珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 6,
+   "habilidades": [
+    {
+     "id": 10,
+     "nombre_es": "Artesano",
+     "nombre_en": "Artisan",
+     "puntos": 1
+    },
+    {
+     "id": 9,
+     "nombre_es": "Afilado",
+     "nombre_en": "Sharpness",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Colm. Robusto",
+     "material_en": "Jhen Mhran Fang",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Agnaktor",
+     "material_en": "Agnaktor Claw",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Deviljho",
+     "material_en": "Deviljho Claw",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "nombre_es": "Artesano +4 [3]",
+   "nombre_en": "Artisan Jwl[3]",
+   "nombre_jp": "匠珠【３】",
+   "rareza": 5,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 10,
+     "nombre_es": "Artesano",
+     "nombre_en": "Artisan",
+     "puntos": 4
+    },
+    {
+     "id": 9,
+     "nombre_es": "Afilado",
+     "nombre_en": "Sharpness",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Amatsu",
+     "material_en": "Amatsu Claw",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Deviljho Jewel",
+     "material_en": "Deviljho Jewel",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "nombre_es": "Esgrima +1 [1]",
+   "nombre_en": "Fencing Jwl[1]",
+   "nombre_jp": "剣豪珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 6,
+   "habilidades": [
+    {
+     "id": 11,
+     "nombre_es": "Esgrima",
+     "nombre_en": "Fencing",
+     "puntos": 1
+    },
+    {
+     "id": 10,
+     "nombre_es": "Artesano",
+     "nombre_en": "Artisan",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Sangre dr. anc.",
+     "material_en": "EldrDragonBlood",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cap. Rthls. pl",
+     "material_en": "Slvr Rthlos Cpc",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Cola Ag. Hielo",
+     "material_en": "Ice Agnktr Tail",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "nombre_es": "Esgrima +4 [3]",
+   "nombre_en": "Fencing Jwl[3]",
+   "nombre_jp": "剣豪珠【３】",
+   "rareza": 4,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 11,
+     "nombre_es": "Esgrima",
+     "nombre_en": "Fencing",
+     "puntos": 4
+    },
+    {
+     "id": 10,
+     "nombre_es": "Artesano",
+     "nombre_en": "Artisan",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Con. Ukanlos",
+     "material_en": "Ukanlos Shell",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Tigrex Agito",
+     "material_en": "Tigrex Jaw",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "nombre_es": "Afilado +1 [1]",
+   "nombre_en": "Razor Jewel[1]",
+   "nombre_jp": "斬鉄珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 6,
+   "habilidades": [
+    {
+     "id": 9,
+     "nombre_es": "Afilado",
+     "nombre_en": "Sharpness",
+     "puntos": 1
+    },
+    {
+     "id": 10,
+     "nombre_es": "Artesano",
+     "nombre_en": "Artisan",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Aleta Agnaktor",
+     "material_en": "Agnaktor Fin",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Concha Jinouga",
+     "material_en": "Jinouga Shell",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Rathian Plate",
+     "material_en": "Rathian Plate",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "nombre_es": "Afilado +4 [3]",
+   "nombre_en": "Razor Jewel[3]",
+   "nombre_jp": "斬鉄珠【３】",
+   "rareza": 4,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 9,
+     "nombre_es": "Afilado",
+     "nombre_en": "Sharpness",
+     "puntos": 4
+    },
+    {
+     "id": 10,
+     "nombre_es": "Artesano",
+     "nombre_en": "Artisan",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Aleta Agnaktor+",
+     "material_en": "Agnaktor Fin+",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Mand. Temible",
+     "material_en": "Horrific Maw",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "nombre_es": "Desen.crit+1[1]",
+   "nombre_en": "CritDraw Jwl[1]",
+   "nombre_jp": "抜刀珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 6,
+   "habilidades": [
+    {
+     "id": 65,
+     "nombre_es": "Desen.crit",
+     "nombre_en": "Crit Draw",
+     "puntos": 1
+    },
+    {
+     "id": 12,
+     "nombre_es": "Experto",
+     "nombre_en": "Expert",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cuerno Retorcido",
+     "material_en": "Twisted Horn",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Concha Diablos",
+     "material_en": "Diablos Shell",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Capar. Uragaan",
+     "material_en": "Uragaan Carapce",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 128,
+   "nombre_es": "Desen.crit+3[2]",
+   "nombre_en": "CritDraw Jwl[2]",
+   "nombre_jp": "抜刀珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 65,
+     "nombre_es": "Desen.crit",
+     "nombre_en": "Crit Draw",
+     "puntos": 3
+    },
+    {
+     "id": 12,
+     "nombre_es": "Experto",
+     "nombre_en": "Expert",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Torax Diablos",
+     "material_en": "Diablos Thorcic",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cap. Barroth H.",
+     "material_en": "Ice Barroth Shl",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 129,
+   "nombre_es": "Desenv. KO+1[1]",
+   "nombre_en": "PunshDrw Jwl[1]",
+   "nombre_jp": "抜打珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 71,
+     "nombre_es": "Desenv. KO",
+     "nombre_en": "PunishDraw",
+     "puntos": 1
+    },
+    {
+     "id": 9,
+     "nombre_es": "Afilado",
+     "nombre_en": "Sharpness",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cin. F. Uragaan",
+     "material_en": "Uragaan Shield",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hueso monstruo+",
+     "material_en": "Monster Bone+",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Uragaan+",
+     "material_en": "Uragaan Scale+",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "nombre_es": "Desenv. KO+4[3]",
+   "nombre_en": "PunshDrw Jwl[3]",
+   "nombre_jp": "抜打珠【３】",
+   "rareza": 4,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 71,
+     "nombre_es": "Desenv. KO",
+     "nombre_en": "PunishDraw",
+     "puntos": 4
+    },
+    {
+     "id": 9,
+     "nombre_es": "Afilado",
+     "nombre_en": "Sharpness",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cu. Maj. negro",
+     "material_en": "MajesticBlkHorn",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Capar. Barioth+",
+     "material_en": "Barioth Carapce",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "nombre_es": "Guardia +1 [1]",
+   "nombre_en": "IronWall Jwl[1]",
+   "nombre_jp": "鉄壁珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 14,
+     "nombre_es": "Guardia",
+     "nombre_en": "Guard",
+     "puntos": 1
+    },
+    {
+     "id": 67,
+     "nombre_es": "Yoga",
+     "nombre_en": "Constitutn",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cap. Barroth",
+     "material_en": "Barroth Shell",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "nombre_es": "Guardia +3 [2]",
+   "nombre_en": "IronWall Jwl[2]",
+   "nombre_jp": "鉄壁珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 3,
+   "req_7estrellas": 6,
+   "habilidades": [
+    {
+     "id": 14,
+     "nombre_es": "Guardia",
+     "nombre_en": "Guard",
+     "puntos": 3
+    },
+    {
+     "id": 67,
+     "nombre_es": "Yoga",
+     "nombre_en": "Constitutn",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pico Agnaktor",
+     "material_en": "Agnaktor Snout",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Concha Agnaktor",
+     "material_en": "Agnaktor Shell",
+     "cantidad": 3
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Aleta Ag. Hielo",
+     "material_en": "Ice Agnktor Fin",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "nombre_es": "Subir prot+1[1]",
+   "nombre_en": "HardWall Jwl[1]",
+   "nombre_jp": "強壁珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 15,
+     "nombre_es": "Subir prot",
+     "nombre_en": "Guard Up",
+     "puntos": 1
+    },
+    {
+     "id": 58,
+     "nombre_es": "Resist.",
+     "nombre_en": "Stamina",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piedra fuego",
+     "material_en": "Fire Stone",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "nombre_es": "Subir prot+3[2]",
+   "nombre_en": "HardWall Jwl[2]",
+   "nombre_jp": "強壁珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 15,
+     "nombre_es": "Subir prot",
+     "nombre_en": "Guard Up",
+     "puntos": 3
+    },
+    {
+     "id": 58,
+     "nombre_es": "Resist.",
+     "nombre_en": "Stamina",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Con. Ag. Hielo",
+     "material_en": "Ice Agnktor Shl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piedra lava",
+     "material_en": "Firecell Stone",
+     "cantidad": 3
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "nombre_es": "Afilador +2 [1]",
+   "nombre_en": "Grinder Jwl[1]",
+   "nombre_jp": "研磨珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 13,
+     "nombre_es": "Afilador",
+     "nombre_en": "Sharpener",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra G. Jaggi",
+     "material_en": "Grt Jaggi Claw",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Min. Machalita",
+     "material_en": "Machalite Ore",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "nombre_es": "SubirDNorm+1[1]",
+   "nombre_en": "StrngShotJwl[1]",
+   "nombre_jp": "強弾珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 19,
+     "nombre_es": "SubirDNorm",
+     "nombre_en": "NormalS Up",
+     "puntos": 1
+    },
+    {
+     "id": 18,
+     "nombre_es": "Retroceso",
+     "nombre_en": "Recoil",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hueso monstruo+",
+     "material_en": "Monster Bone+",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Pez estruendoso",
+     "material_en": "Rumblefish",
+     "cantidad": 5
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "nombre_es": "SubirDNorm+4[3]",
+   "nombre_en": "StrngShotJwl[3]",
+   "nombre_jp": "強弾珠【３】",
+   "rareza": 6,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 19,
+     "nombre_es": "SubirDNorm",
+     "nombre_en": "NormalS Up",
+     "puntos": 4
+    },
+    {
+     "id": 18,
+     "nombre_es": "Retroceso",
+     "nombre_en": "Recoil",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Capar. Agnaktor",
+     "material_en": "Agnaktor Carpce",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Hueso Fuerte",
+     "material_en": "Shrp Mnster Bne",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "nombre_es": "SubirDPerf+1[1]",
+   "nombre_en": "Pierce Jewel[1]",
+   "nombre_jp": "貫通珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 20,
+     "nombre_es": "SubirDPerf",
+     "nombre_en": "PierceS Up",
+     "puntos": 1
+    },
+    {
+     "id": 18,
+     "nombre_es": "Retroceso",
+     "nombre_en": "Recoil",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Mand. Uragaan",
+     "material_en": "Uragaan Jaw",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hercudrome",
+     "material_en": "Hercudrome",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "nombre_es": "SubirDPerf+4[3]",
+   "nombre_en": "Pierce Jewel[3]",
+   "nombre_jp": "貫通珠【３】",
+   "rareza": 4,
+   "ranuras": 3,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 20,
+     "nombre_es": "SubirDPerf",
+     "nombre_en": "PierceS Up",
+     "puntos": 4
+    },
+    {
+     "id": 18,
+     "nombre_es": "Retroceso",
+     "nombre_en": "Recoil",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Uragaan Ruby",
+     "material_en": "Uragaan Ruby",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escarabajo rey",
+     "material_en": "King Scarab",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "nombre_es": "SubirDPerd+1[1]",
+   "nombre_en": "Pellet Jewel[1]",
+   "nombre_jp": "散弾珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 21,
+     "nombre_es": "SubirDPerd",
+     "nombre_en": "PelletS Up",
+     "puntos": 1
+    },
+    {
+     "id": 18,
+     "nombre_es": "Retroceso",
+     "nombre_en": "Recoil",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Isio",
+     "material_en": "Isisium Ore",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Colmillo Wyvern",
+     "material_en": "Wyvern Fang",
+     "cantidad": 5
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "nombre_es": "SubirDPerd+4[3]",
+   "nombre_en": "Pellet Jewel[3]",
+   "nombre_jp": "散弾珠【３】",
+   "rareza": 4,
+   "ranuras": 3,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 21,
+     "nombre_es": "SubirDPerd",
+     "nombre_en": "PelletS Up",
+     "puntos": 4
+    },
+    {
+     "id": 18,
+     "nombre_es": "Retroceso",
+     "nombre_en": "Recoil",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Con. Urag. Acer",
+     "material_en": "SteelUrgnShield",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Gracium",
+     "material_en": "Gracium Ore",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "nombre_es": "AñDNormal +1[1]",
+   "nombre_en": "ShotBonusJwl[1]",
+   "nombre_jp": "加弾珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 22,
+     "nombre_es": "AñDNormal",
+     "nombre_en": "NormalSAdd",
+     "puntos": 1
+    },
+    {
+     "id": 17,
+     "nombre_es": "Vel.recarg",
+     "nombre_en": "Reload Spd",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "H. monstr. med.",
+     "material_en": "Med Mnster Bone",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "nombre_es": "AñDNormal +3[2]",
+   "nombre_en": "ShotBonusJwl[2]",
+   "nombre_jp": "加弾珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 2,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 22,
+     "nombre_es": "AñDNormal",
+     "nombre_en": "NormalSAdd",
+     "puntos": 3
+    },
+    {
+     "id": 17,
+     "nombre_es": "Vel.recarg",
+     "nombre_en": "Reload Spd",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hueso monstruo+",
+     "material_en": "Monster Bone+",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Gr.Pez Cinturón",
+     "material_en": "Cutlassfish",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Rangu+",
+     "material_en": "Rangurtora Clw+",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Hueso sólido",
+     "material_en": "Stout Bone",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "nombre_es": "AñDPerf +2 [1]",
+   "nombre_en": "PrceBonusJwl[1]",
+   "nombre_jp": "加貫珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 23,
+     "nombre_es": "AñDPerf",
+     "nombre_en": "PierceSAdd",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Min. Dragonita",
+     "material_en": "Dragonite Ore",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "nombre_es": "AñDPerd +2 [1]",
+   "nombre_en": "PlltBonusJwl[1]",
+   "nombre_jp": "加散珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 24,
+     "nombre_es": "AñDPerd",
+     "nombre_en": "PelletSAdd",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Concha Hapu",
+     "material_en": "Hapurubokka Shl",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "nombre_es": "AñDispBomb+2[1]",
+   "nombre_en": "BombBonusJwl[1]",
+   "nombre_jp": "加榴珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 25,
+     "nombre_es": "AñDispBomb",
+     "nombre_en": "Crag S Add",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Concha Rathalos",
+     "material_en": "Rathalos Shell",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "nombre_es": "AñDispGr +1 [1]",
+   "nombre_en": "ScttrBnusJwl[1]",
+   "nombre_jp": "加拡珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 26,
+     "nombre_es": "AñDispGr",
+     "nombre_en": "ClustS Add",
+     "puntos": 1
+    },
+    {
+     "id": 17,
+     "nombre_es": "Vel.recarg",
+     "nombre_en": "Reload Spd",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Escama Uragaan",
+     "material_en": "Uragaan Scale",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "nombre_es": "Aña.Corta.+2[1]",
+   "nombre_en": "CuttrBnus Jwl[1]",
+   "nombre_jp": "加斬珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 92,
+     "nombre_es": "Aña.Corta.",
+     "nombre_en": "CutterSAdd",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Pelo Urukususu",
+     "material_en": "Urukusu Pelt",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "nombre_es": "Fue.Rápido+1[1]",
+   "nombre_en": "RapidFireJwl[1]",
+   "nombre_jp": "速射珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 3,
+   "req_7estrellas": 6,
+   "habilidades": [
+    {
+     "id": 74,
+     "nombre_es": "Fue.Rapido",
+     "nombre_en": "Rapid Fire",
+     "puntos": 1
+    },
+    {
+     "id": 17,
+     "nombre_es": "Vel.recarg",
+     "nombre_en": "Reload Spd",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Colmillo Tigrex",
+     "material_en": "Tigrex Fang",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Garra Barioth",
+     "material_en": "Barioth Claw",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cola Wyv. fuego",
+     "material_en": "FireWyvrnBrnStm",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "nombre_es": "Fue.Rápido+4[3]",
+   "nombre_en": "RapidFireJwl[3]",
+   "nombre_jp": "速射珠【３】",
+   "rareza": 5,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 74,
+     "nombre_es": "Fue.Rapido",
+     "nombre_en": "Rapid Fire",
+     "puntos": 4
+    },
+    {
+     "id": 17,
+     "nombre_es": "Vel.recarg",
+     "nombre_en": "Reload Spd",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Colm. Ukanlos",
+     "material_en": "Ukanlos Jaw",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Rathalos Plate",
+     "material_en": "Rathalos Plate",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "nombre_es": "Vel.Recarg+1[1]",
+   "nombre_en": "HighSpeedJwl[1]",
+   "nombre_jp": "早填珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 17,
+     "nombre_es": "Vel.recarg",
+     "nombre_en": "Reload Spd",
+     "puntos": 1
+    },
+    {
+     "id": 18,
+     "nombre_es": "Retroceso",
+     "nombre_en": "Recoil",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Min. Pelagicita",
+     "material_en": "Pelagicite Ore",
+     "cantidad": 3
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "nombre_es": "Vel.Recarg+3[2]",
+   "nombre_en": "HighSpeedJwl[2]",
+   "nombre_jp": "早填珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 2,
+   "req_7estrellas": 5,
+   "habilidades": [
+    {
+     "id": 17,
+     "nombre_es": "Vel.recarg",
+     "nombre_en": "Reload Spd",
+     "puntos": 3
+    },
+    {
+     "id": 18,
+     "nombre_es": "Retroceso",
+     "nombre_en": "Recoil",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Colmillo Naruga",
+     "material_en": "Nargacuga Fang",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Cristal ligero",
+     "material_en": "Lightcrystal",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Garra Drg. Mist.",
+     "material_en": "ThndrGiggnoxClw",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "nombre_es": "Retroceso +1[1]",
+   "nombre_en": "Recoil Jewel[1]",
+   "nombre_jp": "抑反珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 18,
+     "nombre_es": "Retroceso",
+     "nombre_en": "Recoil",
+     "puntos": 1
+    },
+    {
+     "id": 17,
+     "nombre_es": "Vel.recarg",
+     "nombre_en": "Reload Spd",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cresta Barroth",
+     "material_en": "Barroth Skl Shl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Lud. Real",
+     "material_en": "RyalLudrthCrest",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Lomo Barroth+",
+     "material_en": "Barroth Thracic",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "nombre_es": "Retroceso +4[3]",
+   "nombre_en": "Recoil Jewel[3]",
+   "nombre_jp": "抑反珠【３】",
+   "rareza": 5,
+   "ranuras": 3,
+   "req_hr": 6,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 18,
+     "nombre_es": "Retroceso",
+     "nombre_en": "Recoil",
+     "puntos": 4
+    },
+    {
+     "id": 17,
+     "nombre_es": "Vel.recarg",
+     "nombre_en": "Reload Spd",
+     "puntos": -2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Lapisazuli",
+     "material_en": "LapisLazuli Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cola Doboru+",
+     "material_en": "Doboru Tail+",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Torso Blos n.",
+     "material_en": "Blk Blos Spine",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "nombre_es": "Presic. +2 [1]",
+   "nombre_en": "Sniper Jewel[1]",
+   "nombre_jp": "点射珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 2,
+   "habilidades": [
+    {
+     "id": 60,
+     "nombre_es": "Precisión",
+     "nombre_en": "Precision",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Suiko",
+     "material_en": "Suiko Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Cráneo desconoc.",
+     "material_en": "Unknown Skull",
+     "cantidad": 2
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "nombre_es": "Bot.pará. +1[1]",
+   "nombre_en": "Para Ct Jwl[1]",
+   "nombre_jp": "痺瓶珠【１】",
+   "rareza": 6,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 78,
+     "nombre_es": "Bot.pará.",
+     "nombre_en": "ParalyCAdd",
+     "puntos": 1
+    },
+    {
+     "id": 32,
+     "nombre_es": "Ataque",
+     "nombre_en": "Attack",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa parálisis",
+     "material_en": "Paralysis Sac",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "nombre_es": "Bot.pará. +3[2]",
+   "nombre_en": "Para Ct Jwl[2]",
+   "nombre_jp": "痺瓶珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 78,
+     "nombre_es": "Bot.pará.",
+     "nombre_en": "ParalyCAdd",
+     "puntos": 3
+    },
+    {
+     "id": 32,
+     "nombre_es": "Ataque",
+     "nombre_en": "Attack",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Piel Drg. Mist.",
+     "material_en": "ThdrGiggnoxHide",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa Inmovil.",
+     "material_en": "Torpor Sac",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "nombre_es": "Bot.sueño +2[1]",
+   "nombre_en": "Sleep Ct Jwl[1]",
+   "nombre_jp": "眠瓶珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 79,
+     "nombre_es": "Bot.sueño",
+     "nombre_en": "SleepCAdd",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa somnífera",
+     "material_en": "Sleep Sac",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 159,
+   "nombre_es": "Bot.veneno+2[1]",
+   "nombre_en": "PoisonCt Jwl[1]",
+   "nombre_jp": "毒瓶珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 77,
+     "nombre_es": "Bot.Veneno",
+     "nombre_en": "PoisonCAdd",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Bolsa de veneno",
+     "material_en": "Poison Sac",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "nombre_es": "Bot.Poder +1[1]",
+   "nombre_en": "Power Ct Jwl[1]",
+   "nombre_jp": "強瓶珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 2,
+   "req_7estrellas": 4,
+   "habilidades": [
+    {
+     "id": 80,
+     "nombre_es": "Bot.Poder",
+     "nombre_en": "PowerCAdd",
+     "puntos": 1
+    },
+    {
+     "id": 12,
+     "nombre_es": "Experto",
+     "nombre_en": "Expert",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Concha Uroktor",
+     "material_en": "Uroktor Scale",
+     "cantidad": 2
+    },
+    {
+     "material_es": "Nitroseta",
+     "material_en": "Nitroshroom",
+     "cantidad": 5
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "nombre_es": "Bot.Poder +3[2]",
+   "nombre_en": "Power Ct Jwl[2]",
+   "nombre_jp": "強瓶珠【２】",
+   "rareza": 4,
+   "ranuras": 2,
+   "req_hr": 5,
+   "req_7estrellas": 99,
+   "habilidades": [
+    {
+     "id": 80,
+     "nombre_es": "Bot.Poder",
+     "nombre_en": "PowerCAdd",
+     "puntos": 3
+    },
+    {
+     "id": 12,
+     "nombre_es": "Experto",
+     "nombre_en": "Expert",
+     "puntos": -1
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Camp. Bat.",
+     "material_en": "Battlefield Jwl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Concha Uroktor+",
+     "material_en": "Uroktor Scale+",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Trozo Lava",
+     "material_en": "Magma Shard",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "nombre_es": "Bot.Cont. +2[1]",
+   "nombre_en": "ClsRngCt Jwl[1]",
+   "nombre_jp": "接瓶珠【１】",
+   "rareza": 5,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 81,
+     "nombre_es": "Bot.Cont.",
+     "nombre_en": "RazorCAdd",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Esc. Lud. Real",
+     "material_en": "RoyalLudrothScl",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Esponja Inmadura",
+     "material_en": "Juvenile Sponge",
+     "cantidad": 1
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "nombre_es": "AñaFatiga +2[1]",
+   "nombre_en": "FatigeCt Jwl[1]",
+   "nombre_jp": "減瓶珠【１】",
+   "rareza": 4,
+   "ranuras": 1,
+   "req_hr": 1,
+   "req_7estrellas": 3,
+   "habilidades": [
+    {
+     "id": 93,
+     "nombre_es": "Aña.Fatiga",
+     "nombre_en": "FatigeCAdd",
+     "puntos": 2
+    }
+   ],
+   "materiales": [
+    {
+     "material_es": "Joya Akito",
+     "material_en": "Akito Jewel",
+     "cantidad": 1
+    },
+    {
+     "material_es": "Sardina Pecado",
+     "material_en": "Deepsea Sardine",
+     "cantidad": 2
+    },
+    {
+     "material_es": "H. monstr. gr.",
+     "material_en": "Lg Monster Bone",
+     "cantidad": 1
+    }
+   ]
+  }
+ ]
+}

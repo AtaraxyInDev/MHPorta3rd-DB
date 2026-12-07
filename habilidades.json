@@ -1,0 +1,501 @@
+{
+ "game": "Monster Hunter Portable 3rd (HD Ver., NPJB40001)",
+ "total": 99,
+ "habilidades": [
+  {
+   "id": 1,
+   "nombre_es": "Veneno",
+   "nombre_en": "Poison"
+  },
+  {
+   "id": 2,
+   "nombre_es": "Paralisis",
+   "nombre_en": "Paralysis"
+  },
+  {
+   "id": 3,
+   "nombre_es": "Sueño",
+   "nombre_en": "Sleep"
+  },
+  {
+   "id": 4,
+   "nombre_es": "Aturdir",
+   "nombre_en": "Stun"
+  },
+  {
+   "id": 5,
+   "nombre_es": "Barr/Nieve",
+   "nombre_en": "Mud/Snow"
+  },
+  {
+   "id": 6,
+   "nombre_es": "Sentido",
+   "nombre_en": "Sense"
+  },
+  {
+   "id": 7,
+   "nombre_es": "Salud",
+   "nombre_en": "Health"
+  },
+  {
+   "id": 8,
+   "nombre_es": "Vel. recup",
+   "nombre_en": "Rec Speed"
+  },
+  {
+   "id": 9,
+   "nombre_es": "Afilado",
+   "nombre_en": "Sharpness"
+  },
+  {
+   "id": 10,
+   "nombre_es": "Artesano",
+   "nombre_en": "Artisan"
+  },
+  {
+   "id": 11,
+   "nombre_es": "Esgrima",
+   "nombre_en": "Fencing"
+  },
+  {
+   "id": 12,
+   "nombre_es": "Experto",
+   "nombre_en": "Expert"
+  },
+  {
+   "id": 13,
+   "nombre_es": "Afilador",
+   "nombre_en": "Sharpener"
+  },
+  {
+   "id": 14,
+   "nombre_es": "Guardia",
+   "nombre_en": "Guard"
+  },
+  {
+   "id": 15,
+   "nombre_es": "Subir prot",
+   "nombre_en": "Guard Up"
+  },
+  {
+   "id": 16,
+   "nombre_es": "Autoprot.",
+   "nombre_en": "Auto-Guard"
+  },
+  {
+   "id": 17,
+   "nombre_es": "Vel.recarg",
+   "nombre_en": "Reload Spd"
+  },
+  {
+   "id": 18,
+   "nombre_es": "Retroceso",
+   "nombre_en": "Recoil"
+  },
+  {
+   "id": 19,
+   "nombre_es": "SubirDNorm",
+   "nombre_en": "NormalS Up"
+  },
+  {
+   "id": 20,
+   "nombre_es": "SubirDPerf",
+   "nombre_en": "PierceS Up"
+  },
+  {
+   "id": 21,
+   "nombre_es": "SubirDPerd",
+   "nombre_en": "PelletS Up"
+  },
+  {
+   "id": 22,
+   "nombre_es": "AñDNormal",
+   "nombre_en": "NormalSAdd"
+  },
+  {
+   "id": 23,
+   "nombre_es": "AñDPerf",
+   "nombre_en": "PierceSAdd"
+  },
+  {
+   "id": 24,
+   "nombre_es": "AñDPerd",
+   "nombre_en": "PelletSAdd"
+  },
+  {
+   "id": 25,
+   "nombre_es": "AñDispBomb",
+   "nombre_en": "Crag S Add"
+  },
+  {
+   "id": 26,
+   "nombre_es": "AñDispGr",
+   "nombre_en": "ClustS Add"
+  },
+  {
+   "id": 27,
+   "nombre_es": "Atq espec.",
+   "nombre_en": "Status"
+  },
+  {
+   "id": 28,
+   "nombre_es": "Atq. Elem.",
+   "nombre_en": "Elemental"
+  },
+  {
+   "id": 29,
+   "nombre_es": "SubFueBomb",
+   "nombre_en": "BombStrUp"
+  },
+  {
+   "id": 30,
+   "nombre_es": "Hambre",
+   "nombre_en": "Hunger"
+  },
+  {
+   "id": 31,
+   "nombre_es": "Glotoneria",
+   "nombre_en": "Gluttony"
+  },
+  {
+   "id": 32,
+   "nombre_es": "Ataque",
+   "nombre_en": "Attack"
+  },
+  {
+   "id": 33,
+   "nombre_es": "Defensa",
+   "nombre_en": "Defense"
+  },
+  {
+   "id": 34,
+   "nombre_es": "Protección",
+   "nombre_en": "Protection"
+  },
+  {
+   "id": 35,
+   "nombre_es": "Prot. oido",
+   "nombre_en": "HearProtct"
+  },
+  {
+   "id": 36,
+   "nombre_es": "Anti-robo",
+   "nombre_en": "Anti-Theft"
+  },
+  {
+   "id": 37,
+   "nombre_es": "Área ampl.",
+   "nombre_en": "Wide Area"
+  },
+  {
+   "id": 38,
+   "nombre_es": "Mochilero",
+   "nombre_en": "Backpackng"
+  },
+  {
+   "id": 39,
+   "nombre_es": "R. fuego",
+   "nombre_en": "Fire Res"
+  },
+  {
+   "id": 40,
+   "nombre_es": "R. agua",
+   "nombre_en": "Water Res"
+  },
+  {
+   "id": 41,
+   "nombre_es": "R. trueno",
+   "nombre_en": "ThunderRes"
+  },
+  {
+   "id": 42,
+   "nombre_es": "R. hielo",
+   "nombre_en": "Ice Res"
+  },
+  {
+   "id": 43,
+   "nombre_es": "R. dragón",
+   "nombre_en": "Dragon Res"
+  },
+  {
+   "id": 44,
+   "nombre_es": "Res. Calor",
+   "nombre_en": "Heat Res"
+  },
+  {
+   "id": 45,
+   "nombre_es": "Res. Frio",
+   "nombre_en": "Cold Res"
+  },
+  {
+   "id": 46,
+   "nombre_es": "PresViento",
+   "nombre_en": "WindPress"
+  },
+  {
+   "id": 47,
+   "nombre_es": "Recogida",
+   "nombre_en": "Gathering"
+  },
+  {
+   "id": 48,
+   "nombre_es": "Vel. recog",
+   "nombre_en": "HiSpdGathr"
+  },
+  {
+   "id": 49,
+   "nombre_es": "Capricho",
+   "nombre_en": "Whim"
+  },
+  {
+   "id": 50,
+   "nombre_es": "Destino",
+   "nombre_en": "Fate"
+  },
+  {
+   "id": 51,
+   "nombre_es": "VisPsíquic",
+   "nombre_en": "Psychic"
+  },
+  {
+   "id": 52,
+   "nombre_es": "Niv. recup",
+   "nombre_en": "Rec Level"
+  },
+  {
+   "id": 53,
+   "nombre_es": "Combinar",
+   "nombre_en": "Combo Rate"
+  },
+  {
+   "id": 54,
+   "nombre_es": "Combinador",
+   "nombre_en": "Shot Mix"
+  },
+  {
+   "id": 55,
+   "nombre_es": "Evadir",
+   "nombre_en": "Evasion"
+  },
+  {
+   "id": 56,
+   "nombre_es": "Potencial",
+   "nombre_en": "Potential"
+  },
+  {
+   "id": 57,
+   "nombre_es": "Duración",
+   "nombre_en": "LastingPwr"
+  },
+  {
+   "id": 58,
+   "nombre_es": "Resist.",
+   "nombre_en": "Stamina"
+  },
+  {
+   "id": 59,
+   "nombre_es": "Carga",
+   "nombre_en": "Loading"
+  },
+  {
+   "id": 60,
+   "nombre_es": "Precisión",
+   "nombre_en": "Precision"
+  },
+  {
+   "id": 61,
+   "nombre_es": "Comer",
+   "nombre_en": "Eating"
+  },
+  {
+   "id": 62,
+   "nombre_es": "Cortar",
+   "nombre_en": "Carving"
+  },
+  {
+   "id": 63,
+   "nombre_es": "Temb.anul.",
+   "nombre_en": "Quake Res"
+  },
+  {
+   "id": 64,
+   "nombre_es": "Dis.Evadir",
+   "nombre_en": "Evade Dist"
+  },
+  {
+   "id": 65,
+   "nombre_es": "Desen.crit",
+   "nombre_en": "Crit Draw"
+  },
+  {
+   "id": 66,
+   "nombre_es": "TrampaRap.",
+   "nombre_en": "SpeedSetup"
+  },
+  {
+   "id": 67,
+   "nombre_es": "Yoga",
+   "nombre_en": "Constitutn"
+  },
+  {
+   "id": 68,
+   "nombre_es": "Captura",
+   "nombre_en": "Rewards"
+  },
+  {
+   "id": 69,
+   "nombre_es": "Observar",
+   "nombre_en": "Perception"
+  },
+  {
+   "id": 70,
+   "nombre_es": "CargaRápid",
+   "nombre_en": "FastCharge"
+  },
+  {
+   "id": 71,
+   "nombre_es": "Desenv. KO",
+   "nombre_en": "PunishDraw"
+  },
+  {
+   "id": 72,
+   "nombre_es": "Res. Plaga",
+   "nombre_en": "Blight Res"
+  },
+  {
+   "id": 73,
+   "nombre_es": "Sobreviv.",
+   "nombre_en": "Adversity"
+  },
+  {
+   "id": 74,
+   "nombre_es": "Fue.Rapido",
+   "nombre_en": "Rapid Fire"
+  },
+  {
+   "id": 75,
+   "nombre_es": "Estiercol",
+   "nombre_en": "DungMaster"
+  },
+  {
+   "id": 76,
+   "nombre_es": "Antisept.",
+   "nombre_en": "Antiseptic"
+  },
+  {
+   "id": 77,
+   "nombre_es": "Bot.Veneno",
+   "nombre_en": "PoisonCAdd"
+  },
+  {
+   "id": 78,
+   "nombre_es": "Bot.pará.",
+   "nombre_en": "ParalyCAdd"
+  },
+  {
+   "id": 79,
+   "nombre_es": "Bot.sueño",
+   "nombre_en": "SleepCAdd"
+  },
+  {
+   "id": 80,
+   "nombre_es": "Bot.Poder",
+   "nombre_en": "PowerCAdd"
+  },
+  {
+   "id": 81,
+   "nombre_es": "Bot.Cont.",
+   "nombre_en": "RazorCAdd"
+  },
+  {
+   "id": 82,
+   "nombre_es": "Cuerno",
+   "nombre_en": "Horn"
+  },
+  {
+   "id": 83,
+   "nombre_es": "Artillería",
+   "nombre_en": "Gunnery"
+  },
+  {
+   "id": 84,
+   "nombre_es": "Determin.",
+   "nombre_en": "Awaken"
+  },
+  {
+   "id": 85,
+   "nombre_es": "Cazador",
+   "nombre_en": "Huntsman"
+  },
+  {
+   "id": 86,
+   "nombre_es": "NieDefBaja",
+   "nombre_en": "Fortitude"
+  },
+  {
+   "id": 87,
+   "nombre_es": "Fuego Inc",
+   "nombre_en": "Fire Atk"
+  },
+  {
+   "id": 88,
+   "nombre_es": "Agua Inc",
+   "nombre_en": "Water Atk"
+  },
+  {
+   "id": 89,
+   "nombre_es": "Trueno Inc",
+   "nombre_en": "Thundr Atk"
+  },
+  {
+   "id": 90,
+   "nombre_es": "Hielo Inc",
+   "nombre_en": "Ice Attack"
+  },
+  {
+   "id": 91,
+   "nombre_es": "Dragon Inc",
+   "nombre_en": "Dragon Atk"
+  },
+  {
+   "id": 92,
+   "nombre_es": "Aña.Corta.",
+   "nombre_en": "CutterSAdd"
+  },
+  {
+   "id": 93,
+   "nombre_es": "Aña.Fatiga",
+   "nombre_en": "FatigeCAdd"
+  },
+  {
+   "id": 94,
+   "nombre_es": "Aguijón",
+   "nombre_en": "Debilitate"
+  },
+  {
+   "id": 95,
+   "nombre_es": "GolpePes.",
+   "nombre_en": "Slam"
+  },
+  {
+   "id": 96,
+   "nombre_es": "KO",
+   "nombre_en": "KO"
+  },
+  {
+   "id": 97,
+   "nombre_es": "Atq.Fatiga",
+   "nombre_en": "FatigueAtk"
+  },
+  {
+   "id": 98,
+   "nombre_es": "Vel.Guarda",
+   "nombre_en": "Sheathe"
+  },
+  {
+   "id": 99,
+   "nombre_es": "Rec.Resist",
+   "nombre_en": "Will Recov"
+  }
+ ]
+}

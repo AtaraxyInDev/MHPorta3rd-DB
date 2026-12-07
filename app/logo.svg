@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".38" r=".75">
+      <stop offset="0" stop-color="#4a2418"/>
+      <stop offset=".6" stop-color="#2b1310"/>
+      <stop offset="1" stop-color="#160a09"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe08a"/>
+      <stop offset=".45" stop-color="#f0b445"/>
+      <stop offset="1" stop-color="#a06a1f"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd75e"/>
+      <stop offset="1" stop-color="#8a6d2f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- badge -->
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="url(#bg)" stroke="url(#rim)" stroke-width="2"/>
+  <rect x="5" y="5" width="54" height="54" rx="10.5" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="1"/>
+
+  <!-- brush swoosh (wing) -->
+  <path d="M13 22 C 26 10, 46 9, 53 17 C 46 17, 39 19, 33 23 C 44 25, 51 30, 52 37 C 45 32, 37 31, 31 33 C 40 36, 45 40, 45 46 C 39 42, 31 41, 24 43 L 27 37 C 32 35, 35 33, 35 31 C 35 28, 30 26, 23 26 Z"
+        fill="#050308" stroke="#c98f2e" stroke-opacity=".45" stroke-width=".7"/>
+
+  <!-- the calligraphic 3 -->
+  <text x="31" y="46" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-style="italic" font-weight="700" font-size="40"
+        fill="url(#gold)" stroke="#0d0803" stroke-width="1.8" paint-order="stroke">3</text>
+
+  <!-- rd -->
+  <text x="45" y="57" font-family="Georgia, 'Times New Roman', serif" font-style="italic"
+        font-weight="700" font-size="12" fill="url(#gold)" stroke="#0d0803" stroke-width=".8" paint-order="stroke">rd</text>
+</svg>

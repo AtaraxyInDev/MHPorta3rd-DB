@@ -1,0 +1,11 @@
+{
+  "appId": "dev.ataraxindev.mhp3rddb",
+  "appName": "MHP3rd DB",
+  "webDir": "app",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "mhporta3rd-db",
+  "version": "1.0.0",
+  "description": "MHP3rd Database — armas, armaduras, joyas, talismanes y habilidades (ES/EN)",
+  "private": true,
+  "scripts": {
+    "build": "echo 'static app, no build step'",
+    "sync": "cap sync android",
+    "apk": "cd android && gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^6.2.0",
+    "sharp": "^0.35.6"
+  }
+}
