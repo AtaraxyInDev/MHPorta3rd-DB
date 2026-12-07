@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MHP3rd — Base de datos</title>
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<meta id="meta-desc" name="description" content="Base de datos de Monster Hunter Portable 3rd: armas, armaduras, joyas, talismanes y habilidades en español e inglés.">
+<meta name="theme-color" content="#17151a">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader">
+  <div class="ld-win">
+    <img src="logo.svg" alt="" class="ld-logo">
+    <div class="ld-spin"></div>
+    <p id="ld-txt">Cargando base de datos…</p>
+  </div>
+</div>
+<script>try{if(localStorage.getItem('mhp3-lang')==='en')document.getElementById('ld-txt').textContent='Loading database…';}catch(e){}</script>
+<header>
+  <div class="hrow">
+  <div class="brand">
+    <img id="logo" src="logo.svg" alt="MHP3rd" width="46" height="46">
+    <div class="btxt">
+      <h1><span id="h1a">Base de datos</span> <span id="h1b">MHP3rd</span></h1>
+      <p class="tag" id="tag">Monster Hunter Portable 3rd — en español</p>
+    </div>
+  </div>
+  <nav id="tabs">
+    <button data-tab="armas" class="active">Armas</button>
+    <button data-tab="armaduras">Armaduras</button>
+    <button data-tab="joyas">Joyas</button>
+    <button data-tab="talismanes">Talismanes</button>
+    <button data-tab="habilidades">Habilidades</button>
+  </nav>
+  </div>
+  <div class="langsw" id="langsw" role="group" aria-label="Idioma / Language">
+    <svg class="globe" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="8.6"/>
+      <path d="M3.4 12h17.2M12 3.4c2.8 3.2 2.8 14 0 17.2M12 3.4c-2.8 3.2-2.8 14 0 17.2"/>
+    </svg>
+    <button data-lang="es" class="on">Español</button><button data-lang="en">English</button>
+  </div>
+</header>
+
+<div id="toolbar">
+  <input id="q" type="search" placeholder="Buscar nombre…" autocomplete="off">
+  <select id="f-kind"><option value="">— Tipo/parte —</option></select>
+  <select id="f-htype"><option value="">— Tipo —</option></select>
+  <input id="f-skill" list="dl-skills" autocomplete="off" placeholder="Cualquier habilidad"><datalist id="dl-skills"></datalist>
+  <select id="f-points"><option value="0">Puntos ≥ …</option></select>
+  <select id="f-slots"><option value="">Ranuras ≥ …</option></select>
+  <select id="f-rarity"><option value="0">Rareza ≥ …</option></select>
+  <span id="grp-btns" hidden>
+    <button id="g-col" type="button" title="Colapsar todo">–</button>
+    <button id="g-exp" type="button" title="Expandir todo">+</button>
+  </span>
+  <span id="count"></span>
+</div>
+
+<main>
+  <div id="listwrap">
+    <div id="list"></div>
+    <div id="empty" hidden>No hay resultados con estos filtros.</div>
+    <button id="more" hidden>Mostrar más</button>
+  </div>
+  <aside id="detail" hidden>
+    <button id="close-detail" aria-label="Cerrar">×</button>
+    <div id="detail-body"></div>
+  </aside>
+</main>
+
+<footer id="foot">
+  <p>© 2026 <a class="link" href="https://github.com/AtaraxyInDev" target="_blank" rel="noopener">AtaraxyInDev</a></p>
+</footer>
+
+<div id="skill-pop" hidden>
+  <div class="sp-win" role="dialog" aria-modal="true">
+    <i class="cn tl"></i><i class="cn tr"></i><i class="cn bl"></i><i class="cn br"></i>
+    <button class="sp-x" id="sp-close" aria-label="Cerrar">×</button>
+    <div class="sp-title" id="sp-title"></div>
+    <div class="sp-desc" id="sp-desc"></div>
+    <div class="sp-div"></div>
+    <div class="sp-act-head" id="sp-act-head"></div>
+    <div class="sp-rows" id="sp-rows"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="icons.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
