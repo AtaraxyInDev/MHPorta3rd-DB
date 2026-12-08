@@ -86,8 +86,10 @@ const WEAPON_TYPES = [
 const SHARP_COLORS = ['#ff0032', '#ff3f00', '#ffca00', '#41f000', '#1569ff', '#f0f0f0'];
 const SHARP_NAMES = ['rojo', 'naranja', 'amarillo', 'verde', 'azul', 'blanco'];
 
+let detailPushed = false;   // ¿hay una entrada de historial reservada al panel de detalle?
 const state = {
   tab: 'armas', kind: '', q: '', skill: '', skillQ: '', points: 0, slots: 0, rarity: 0,
+  elem: '', sort: '',             // filtros propios de armas: elemento y orden de ataque/afinidad
   htype: 'espadachín',   // filtro por defecto en armaduras: maestro vs artillero
   open: {},          // grupos expuestos manualmente { clave: bool }
   allOpen: null,     // anulación global: null | true | false
@@ -98,7 +100,7 @@ const state = {
 function esc(s) { return String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
 function norm(s) { return s.trim().toLowerCase(); }
 function rarCls(r) { return 'q' + r; }
-function isFiltered() { return !!(state.q || state.skill || state.skillQ || state.points || state.slots || state.rarity || state.kind); }
+function isFiltered() { return !!(state.q || state.skill || state.skillQ || state.points || state.slots || state.rarity || state.kind || state.elem || state.sort); }
 
 function chipHtml(h) {
   const neg = (h.puntos ?? 0) < 0;
@@ -136,6 +138,7 @@ function slotDots(n) { return n ? '●'.repeat(n) : '—'; }
 /* ---------- elementos ---------- */
 const ELEM_ES = { Fire: 'Fuego', Water: 'Agua', Thunder: 'Trueno', Ice: 'Hielo',
   Dragon: 'Dragón', Poison: 'Veneno', Paralyze: 'Parálisis', Sleep: 'Sueño' };
+const ELEM_KEYS = Object.keys(ELEM_ES);
 function elemHtml(sp) {
   if (!sp) return '—';
   const m = String(sp).match(/^([A-Za-z]+)\s*(-?\d+)?$/);
@@ -168,6 +171,10 @@ function filterWeapon(w) {
   if (state.q && !(w.nombre_es + ' ' + w.nombre_en).toLowerCase().includes(state.q)) return false;
   if (state.rarity && w.rareza < state.rarity) return false;
   if (state.slots && (w.ranuras || 0) < state.slots) return false;
+  if (state.elem) {
+    const m = String(w.especial || '').match(/^([A-Za-z]+)/);
+    if (!m || m[1] !== state.elem) return false;
+  }
   return true;
 }
 function gearAll() {
@@ -365,10 +372,26 @@ function pickSetPiece(same, item) {
 function renderWeapons() {
   const list = armasList();
   const byEn = weaponByEn(list);
-  // el tipo de arma mantiene el árbol; la búsqueda/rareza/ranuras/habilidad aplanan
-  const filtering = !!(state.q || state.skill || state.points || state.slots || state.rarity);
+  // el tipo de arma mantiene el árbol; búsqueda/rareza/ranuras/habilidad/elemento aplanan; el orden aplana y ordena
+  const sorting = !!state.sort;
+  const filtering = !!(state.q || state.skill || state.points || state.slots || state.rarity || state.elem || state.sort);
   let html = '', total = 0;
-  if (filtering) {
+  if (sorting) {
+    const [k, dir] = state.sort.split('-');
+    const sign = dir === 'asc' ? -1 : 1;
+    const shown = list.filter(filterWeapon).sort((a, b) => {
+      const va = k === 'atk' ? (a.ataque || 0) : (a.afinidad || 0);
+      const vb = k === 'atk' ? (b.ataque || 0) : (b.afinidad || 0);
+      return (vb - va) * sign || b.rareza - a.rareza;
+    });
+    total = shown.length;
+    html = shown.map(w => rowHtml(
+      'w:' + w.nombre_en, rarCls(w.rareza),
+      `<span class="nm ${RAR[w.rareza]}">${esc(wName(w))}</span>`,
+      `<span>ATK ${w.ataque}</span>·<span>${w.afinidad}%</span>·<span class="slots">${slotDots(w.ranuras)}</span>` +
+        (w.especial ? `·${elemHtml(w.especial)}` : ''),
+      sharpLinesHtml(w) + gunLinesHtml(w, ALL_BY_EN) + recipeLine(w))).join('');
+  } else if (filtering) {
     const shown = list.filter(filterWeapon);
     total = shown.length;
     const groups = new Map();
@@ -430,7 +453,16 @@ function renderArmors() {
     }
   }
   let html = '';
-  for (const [key, gr] of groups) {
+  let entries = [...groups.entries()];
+  const sortDef = state.sort === 'def-desc' ? 1 : state.sort === 'def-asc' ? -1 : 0;
+  if (sortDef) {
+    // ordena piezas dentro de cada set y los sets por su defensa máxima
+    for (const [, gr] of entries)
+      gr.items.sort((a, b) => (b.defensa_max - a.defensa_max) * sortDef || (b.defensa_base - a.defensa_base) * sortDef);
+    const maxOf = gr => Math.max(...gr.items.map(i => i.defensa_max));
+    entries.sort((a, b) => (maxOf(b[1]) - maxOf(a[1])) * sortDef);
+  }
+  for (const [key, gr] of entries) {
     const items = gr.items, fam = gr.fam, var_ = gr.var_, ht = gr.ht;
     const defSumBase = items.reduce((s, i) => s + i.defensa_base, 0);
     const defSumMax = items.reduce((s, i) => s + i.defensa_max, 0);
@@ -548,16 +580,20 @@ function render() {
     state.allOpen = null;
     h.parentElement.classList.toggle('open', !cur);
   });
-  // filas
+  // filas (un segundo clic sobre la misma fila cierra el panel)
   $('#list').querySelectorAll('.row').forEach(r => r.onclick = e => {
     const chip = e.target.closest('.chip');
     if (chip && chip.dataset.skill) { openSkillPop(chip.dataset.skill); return; }
-    selectByKey(r.dataset.key, r);
+    const key = r.dataset.key;
+    if ($('#detail').hidden === false && state.selectedKey === key) { closeDetail(); return; }
+    selectByKey(key, r);
   });
   $('#list').querySelectorAll('tbody tr').forEach(tr => tr.onclick = e => {
     const chip = e.target.closest('.chip');
     if (chip && chip.dataset.skill) { openSkillPop(chip.dataset.skill); return; }
-    selectByKey(tr.dataset.key, tr);
+    const key = tr.dataset.key;
+    if ($('#detail').hidden === false && state.selectedKey === key) { closeDetail(); return; }
+    selectByKey(key, tr);
   });
   saveCfg();
 }
@@ -581,16 +617,36 @@ function selectByKey(key, el) {
 }
 
 /* ---------- navegación ---------- */
-function switchTab(tab) {
+/* ---------- panel de detalle + historial ----------
+   Al abrir el panel se empuja una entrada de historial para que el botón/gesto
+   «atrás» del móvil la cierre en vez de salir de la app. */
+function hideDetail() {
+  $('#detail').hidden = true;
+  document.body.classList.remove('detail-open');
+  state.selected = null; state.selectedKey = '';
+  $('#list').querySelectorAll('.sel').forEach(x => x.classList.remove('sel'));
+}
+function closeDetail() {
+  hideDetail();
+  if (detailPushed) { detailPushed = false; history.back(); } // el popstate posterior no hace nada
+}
+window.addEventListener('popstate', () => {
+  detailPushed = false;
+  if (!$('#detail').hidden) hideDetail();
+});
+
+function switchTab(tab, keepDetail) {
   $('#tabs .active').classList.remove('active');
   const btn = $(`#tabs button[data-tab="${tab}"]`);
   if (btn) btn.classList.add('active');
   state.tab = tab;
-  Object.assign(state, { q: '', kind: '', skill: '', skillQ: '', points: 0, slots: 0, rarity: 0, htype: 'espadachín', shown: PAGE, selected: null, selectedKey: '', open: {} });
+  Object.assign(state, { q: '', kind: '', skill: '', skillQ: '', points: 0, slots: 0, rarity: 0, elem: '', sort: '', htype: 'espadachín', shown: PAGE, selected: null, selectedKey: '', open: {} });
   $('#q').value = '';
   $('#f-skill').value = '';
-  $('#detail').hidden = true;
-  document.body.classList.remove('detail-open');
+  if (!keepDetail) {
+    hideDetail();
+    if (detailPushed) { detailPushed = false; history.back(); }
+  }
   syncToolbar(); render();
 }
 
@@ -831,9 +887,11 @@ function showDetail(item) {
         h += `<h3>${esc(T('tab_charms'))}</h3><p><a class="link" id="go-charms">${esc(T('view_charms'))} ${num(rel.charms)}</a></p>`;
     }
   }
+  const wasHidden = $('#detail').hidden;
   $('#detail-body').innerHTML = h;
   $('#detail').hidden = false;
   document.body.classList.add('detail-open');
+  if (wasHidden) { detailPushed = true; try { history.pushState({ mhp3: 'detail' }, ''); } catch (e) { /* entorno sin historial */ } }
 
   $('#detail-body').querySelectorAll('a.link[data-w], .tnode[data-w]').forEach(a => a.onclick = () => {
     const w = armasList().find(x => x.nombre_en === a.dataset.w || norm(x.nombre_es) === norm(a.dataset.w));
@@ -847,14 +905,14 @@ function showDetail(item) {
     const parte = a.dataset.gear, en = a.dataset.n;
     const item2 = (DB.armaduras[parte] || []).find(g => g.nombre_en === en);
     if (!item2) return;
-    switchTab('armaduras');
+    switchTab('armaduras', true);
     state.selected = item2; state.selectedKey = 'g:' + parte + ':' + en;
     render(); showDetail(item2);
   });
   $('#detail-body').querySelectorAll('a.link[data-joya]').forEach(a => a.onclick = () => {
     const item2 = DB.joyas.find(j => j.nombre_es === a.dataset.joya);
     if (!item2) return;
-    switchTab('joyas');
+    switchTab('joyas', true);
     state.selected = item2; state.selectedKey = 'j:' + item2.nombre_es;
     render(); showDetail(item2);
   });
@@ -866,12 +924,7 @@ function showDetail(item) {
   };
 }
 
-$('#close-detail').onclick = () => {
-  $('#detail').hidden = true;
-  document.body.classList.remove('detail-open');
-  state.selected = null; state.selectedKey = '';
-  $('#list').querySelectorAll('.sel').forEach(x => x.classList.remove('sel'));
-};
+$('#close-detail').onclick = closeDetail;
 
 /* ---------- controles ---------- */
 function fillSelect(sel, options, placeholder) {
@@ -937,6 +990,34 @@ function syncToolbar() {
   } else {
     kindSel.innerHTML = `<option value="">${esc(T('skills_only'))}</option>`;
   }
+  /* filtros de armas: elemento (iconos) y orden por ataque/afinidad/defensa */
+  const ef = $('#f-elems'), sortSel = $('#f-sort');
+  const showW = tab === 'armas';
+  const showSort = tab === 'armas' || tab === 'armaduras';
+  ef.hidden = !showW; ef.style.display = showW ? '' : 'none';
+  sortSel.hidden = !showSort; sortSel.style.display = showSort ? '' : 'none';
+  if (showW) {
+    ef.innerHTML = ELEM_KEYS.map(en =>
+      `<button type="button" class="efbtn${state.elem === en ? ' on' : ''}" data-e="${en}" title="${esc(elemName(en))}">${(window.ELEM_ICONS || {})[en] || ''}</button>`
+    ).join('');
+    ef.querySelectorAll('.efbtn').forEach(b => b.onclick = () => {
+      state.elem = state.elem === b.dataset.e ? '' : b.dataset.e;
+      ef.querySelectorAll('.efbtn').forEach(x => x.classList.toggle('on', x.dataset.e === state.elem));
+      state.shown = PAGE;
+      render();
+    });
+  }
+  if (showSort) {
+    fillSelect(sortSel, tab === 'armas'
+      ? [
+          ['atk-desc', `${T('attack')} · ${T('hi_first')}`], ['atk-asc', `${T('attack')} · ${T('lo_first')}`],
+          ['aff-desc', `${T('affinity')} · ${T('hi_first')}`], ['aff-asc', `${T('affinity')} · ${T('lo_first')}`],
+        ]
+      : [
+          ['def-desc', `${T('defense')} · ${T('hi_first')}`], ['def-asc', `${T('defense')} · ${T('lo_first')}`],
+        ], T('sort'));
+    sortSel.value = state.sort;
+  }
   const skNames = LANG === 'es' ? SKILL_NAMES : SKILL_NAMES_EN;
   $('#dl-skills').innerHTML = skNames.map(n => `<option value="${esc(n)}">`).join('');
   syncSkillPoints();
@@ -972,6 +1053,7 @@ $('#f-skill').oninput = e => {
 $('#f-points').onchange = e => { state.points = +e.target.value || 0; state.shown = PAGE; render(); };
 $('#f-slots').onchange = e => { state.slots = +e.target.value || 0; state.shown = PAGE; render(); };
 $('#f-rarity').onchange = e => { state.rarity = +e.target.value || 0; state.shown = PAGE; render(); };
+$('#f-sort').onchange = e => { state.sort = e.target.value; state.shown = PAGE; render(); };
 $('#g-col').onclick = () => { state.allOpen = false; render(); };
 $('#g-exp').onclick = () => { state.allOpen = true; render(); };
 $('#more').onclick = () => { state.shown += PAGE; render(); };
@@ -987,6 +1069,8 @@ function loadCfg() {
   if (typeof c.htype === 'string' && ['', 'espadachín', 'artillero'].includes(c.htype)) state.htype = c.htype;
   for (const k of ['points', 'slots', 'rarity'])
     if (Number.isFinite(c[k]) && c[k] >= 0) state[k] = c[k] | 0;
+  if (ELEM_KEYS.includes(c.elem)) state.elem = c.elem; else state.elem = '';
+  if (['atk-desc', 'atk-asc', 'aff-desc', 'aff-asc', 'def-desc', 'def-asc'].includes(c.sort)) state.sort = c.sort; else state.sort = '';
   const kindOk =
     state.tab === 'armas' ? (!c.kind || WEAPON_TYPES.some(t => t[0] === c.kind)) :
     state.tab === 'armaduras' ? (!c.kind || !!DB.armaduras[c.kind]) :
@@ -1000,6 +1084,7 @@ function saveCfg() {
     localStorage.setItem(CFG_KEY, JSON.stringify({
       tab: state.tab, kind: state.kind, htype: state.htype,
       points: state.points, slots: state.slots, rarity: state.rarity,
+      elem: state.elem, sort: state.sort,
       allOpen: state.allOpen, open: state.open,
     }));
   } catch (e) { /* almacenamiento lleno o no disponible */ }

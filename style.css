@@ -105,6 +105,18 @@ select {
 }
 #count { color: var(--muted); font-size: 13px; margin-left: auto; white-space: nowrap; }
 
+/* filtro de elemento por iconos (pestaña armas) */
+.elemfilter { display: inline-flex; align-items: center; gap: 3px; }
+.efbtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px; padding: 0;
+  background: var(--bg3); border: 1px solid var(--line); border-radius: 4px;
+  cursor: pointer; opacity: .45; filter: saturate(.6);
+}
+.efbtn .ei { width: 19px; height: 19px; flex: 0 0 19px; }
+.efbtn:hover { opacity: .8; }
+.efbtn.on { opacity: 1; filter: none; border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold-dim) inset; }
+
 /* elementos / estados */
 .elem { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
 .ei { width: 15px; height: 15px; flex: 0 0 15px; }
